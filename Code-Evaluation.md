@@ -1,0 +1,1 @@
+* Code evaluation for each code cell has the current working directory (`process.cwd()`) set to the directory where the notebook file is saved.
