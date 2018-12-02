@@ -1,5 +1,3 @@
-# Terms and conditions
-
 When you started using Data-Forge Notebook you agreed to the terms and conditions in this document. 
 
 Your continued use of Data-Forge Notebook is conditional on your acceptance and compliance with these terms. 
