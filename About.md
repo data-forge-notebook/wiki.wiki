@@ -1,6 +1,5 @@
-# About Data-Forge Notebook
+Data-Forge Notebook has been developed by Ashley Davis.
 
-Data-Forge Notebook has been developed by Ashley Davis.<br>
 It is a notebook-style app for data analysis, transformation and visualization in JavaScript for Windows, MacOS and Linux.
 
 Want to get in touch? 
