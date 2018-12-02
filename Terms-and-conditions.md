@@ -1,4 +1,4 @@
-# Terms and conditions / Privacy policy
+# Terms and conditions
 
 When you started using Data-Forge Notebook you agreed to the terms and conditions in this document. 
 
