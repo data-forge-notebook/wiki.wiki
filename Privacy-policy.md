@@ -1,5 +1,3 @@
-# Privacy policy
-
 Data-Forge Notebook will record and store a minimal amount of information on your behalf.    
 
 The information we will store is your email address, a hashed identifier for your machine and a record of the operating system on which you are running this software. 
