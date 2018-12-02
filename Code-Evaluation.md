@@ -1,8 +1,9 @@
-TODO:
-Like normal js
-Uses Node.js
-npm modules auto installed in same directory
-Can include your own code modules
-Can load data from current directory using Node.js fs functions.
 
+* Data-Forge Notebook evaluates the code in your notebook using Node.js. 
+* You can use any code that you would normally use in Node.js.
+* To be evaluated your notebook is concatenated into a single JavaScript file. 
+* NPM modules can be used, they are automatically installed the first time you run the code.
+* NPM modules are installed in the same directory where you saved the notebook.
+* You can load your own JavaScript Node.js modules using paths relative to the directory where you saved the notebook.
+* You can use Node.js file system functions to read and write files using paths relative to the directory where you saved the notebook.
 * Code evaluation for each code cell has the current working directory (`process.cwd()`) set to the directory where the notebook file is saved.
