@@ -6,6 +6,8 @@ You might also want to watch [the short getting started video](https://www.youtu
 
 If you have any problems that aren't covered in this guide, please email support@data-forge-notebook.com and we'll get you some help ASAP.
 
+Please feel free to make your edits to this page and help us improve it.
+
 ## Getting access to DFN
 
 If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) and register your interest.
