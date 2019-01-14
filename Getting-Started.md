@@ -36,11 +36,12 @@ After installing and then running DFN, the first time around you will have to en
 
 ## What does it include?
 
--- Node.js
+-- Embedded portable Node.js doesn't interfere with your existing Node.js
 -- It's just like coding normal Node.js JavaScript, except you have access to some advanced viz capabilities.
 -- all of npm!
 -- think of a notebook as you would a single JavaScript file.
 -- Variables that you define in cells are accessible in other cells.
+-- Diagram show the editor encapsulating Node.js
 
 ## How is it structured?
 
