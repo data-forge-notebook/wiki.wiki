@@ -6,13 +6,17 @@ You might also want to watch [the short getting started video](https://www.youtu
 
 If you have any problems that aren't covered in this guide, please email support@data-forge-notebook.com and we'll get you some help ASAP.
 
+## Getting access to DFN
+
+If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) and register your interest.
+
 ## Installation
 
 After purchasing DFN you will have been sent a welcome email. This email contains your licence key and download links for DFN on various platforms. 
 
-Please take a copy of your licence key and store it somewhere save.
+Please take a copy of your licence key and store it in a safe place.
 
-Click on the appropriate link to download DFN for your platform. 
+Click on the appropriate link in the email to download the correct version of DFN for your platform. 
 
 ### Windows
 
@@ -20,18 +24,21 @@ The Windows download is a self-installing executable. Once downloaded, double-cl
 
 ### MacOS
 
+After downloading the dmg file double-click to open the installer window. Then drag the icon into your Applications folder. After installation has completed you can find DFN in Finder in your Applications folder. Because the application isn't yet digitally signed you may need to go into your system preferences and allow it to run.
+
 ### Linux
 
-The 
+After downloading the archive file unpack it to an appropriate folder on your system. You can then browse into this folder and double-click to start the application.
 
 ## Activate DFN
 
-After installing and then running DFN, the first time around you will have to enter your licence key. Please copy and paste your licence key when requested to do so. DFN will spend a moment to validate your licence and activate itself.
+After installing and then running DFN, the first time around you will have to enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will spend a moment to validate your licence and activate itself.
 
 ## First startup
 
 You are now presented with the default notebook.
 
+-- screenie of the default notebook. Annotate to show markdown and code cell.
 
 ### Evaluate the notebook
 
