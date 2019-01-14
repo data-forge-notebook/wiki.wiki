@@ -37,6 +37,10 @@ After installing and then running DFN, the first time around you will have to en
 ## What does it include?
 
 -- Node.js
+-- It's just like coding normal Node.js JavaScript, except you have access to some advanced viz capabilities.
+-- all of npm!
+-- think of a notebook as you would a single JavaScript file.
+-- Variables that you define in cells are accessible in other cells.
 
 ## How is it structured?
 
@@ -106,6 +110,11 @@ todo: link to viz example.
 
 --todo
 -- screenie, show example code module
+
+## Synchronous vs asynchronous coding
+
+-- Each cell is async. Use sync or async coding. What ever you want!
+
 
 ## Exporting your notebook
 
