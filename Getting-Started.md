@@ -34,9 +34,17 @@ After downloading the archive file unpack it to an appropriate folder on your sy
 
 After installing and then running DFN, the first time around you will have to enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will spend a moment to validate your licence and activate itself.
 
+## What does it include?
+
+-- Node.js
+
+## How is it structured?
+
+--todo: show editor and evaluation engine.
+
 ## First startup
 
-You are now presented with the default notebook.
+After starting DFN the first time you are presented with the default notebook.
 
 -- screenie of the default notebook. Annotate to show markdown and code cell.
 
@@ -74,13 +82,19 @@ You are now presented with the default notebook.
 ## Basic file commands
 
 -- screenie, shoe menu and toolbar
-
+-- recent files
 
 ## Subsequent startups
 
 -- remember most recent notebook
 
-## Visualizint
+## Output and visualization
+
+-- console.log
+-- display
+todo: link to more docs on output/display
+todo: link to more docs on visualizatin
+todo: link to viz example.
 
 ## Loading local files
 
@@ -93,6 +107,9 @@ You are now presented with the default notebook.
 --todo
 -- screenie, show example code module
 
+## Exporting your notebook
+
+--todo
 
 ## Getting more help
 
