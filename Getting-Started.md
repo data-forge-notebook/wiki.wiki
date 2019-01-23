@@ -8,6 +8,8 @@ If you have any problems that aren't covered in this guide, please email support
 
 Please feel free to make your edits to this page and help us improve it.
 
+To understand more about what's included and how it works please see the [Overview](Overview).
+
 ## Getting access to DFN
 
 If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) and register your interest.
@@ -26,7 +28,7 @@ The Windows download is a self-installing executable. Once downloaded, double-cl
 
 ### MacOS
 
-After downloading the dmg file double-click to open the installer window. Then drag the icon into your Applications folder. After installation has completed you can find DFN in Finder in your Applications folder. Because the application isn't yet digitally signed you may need to go into your system preferences and allow it to run.
+After downloading the dmg file double-click to open the installer window. Then drag the icon into your Applications folder. After installation has completed you can find DFN in Finder in your Applications folder. Because the application isn't yet digitally signed you may need to go into your system preferences and give it permission to run.
 
 ### Linux
 
@@ -34,20 +36,8 @@ After downloading the archive file unpack it to an appropriate folder on your sy
 
 ## Activate DFN
 
-After installing and then running DFN, the first time around you will have to enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will spend a moment to validate your licence and activate itself.
+After installing and then running DFN, the first time around you must enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will take a moment to validate your licence and activate itself.
 
-## What does it include?
-
--- Embedded portable Node.js doesn't interfere with your existing Node.js
--- It's just like coding normal Node.js JavaScript, except you have access to some advanced viz capabilities.
--- all of npm!
--- think of a notebook as you would a single JavaScript file.
--- Variables that you define in cells are accessible in other cells.
--- Diagram show the editor encapsulating Node.js
-
-## How is it structured?
-
---todo: show editor and evaluation engine.
 
 ## First startup
 
