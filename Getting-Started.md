@@ -38,13 +38,13 @@ After downloading the archive file unpack it to an appropriate folder on your sy
 
 After installing and then running DFN, the first time around you must enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will take a moment to validate your licence and activate itself.
 
-## First startup
+## First startup 
 
 After starting DFN the first time you are presented with the default notebook:
 
 [[images/getting-started/Default notebook - annotated.png]]
 
-### Evaluate the default notebook
+### Evaluate the notebook's code
 
 First thing for you to try after starting DFN is to run the default notebook. To do that you should click the run button:
 
