@@ -44,19 +44,23 @@ After starting DFN the first time you are presented with the default notebook:
 
 [[images/getting-started/Default notebook - annotated.png]]
 
-### Evaluate the notebook
+### Evaluate the default notebook
 
 First thing for you to try after starting DFN is to run the default notebook. To do that you should click the run button:
 
 [[images/getting-started/Default notebook - click the run button - annotated.png]]
 
-Try changing the code, for example replace `console.log("Hello data analysis in JavaScript!");` with `console.log("I'm getting the hang of this!");`. Now run your updated code and see how the output changes:
-
-[[images/getting-started/Default notebook - change the code - annotated.png]]
-
 After running the default notebook you'll see output from the code cell displayed in the notebook after the code cell:
 
 [[images/getting-started/Default notebook - output generated - annotated.png]]
+
+### Edit some code
+
+Now try changing the code, for example replace `console.log("Hello data analysis in JavaScript!");` with `console.log("I'm getting the hang of this!");`. Now run your updated code and see how the output changes:
+
+[[images/getting-started/Default notebook - change the code - annotated.png]]
+
+### Edit some markdown text
 
 Now let's try editing the markdown cell. Markdown is a text format that is used for editing rich text. Normally markdown is rendered as rich text, but when you click into a markdown cell you can edit the raw text:
 
