@@ -72,21 +72,21 @@ Now let's try editing the markdown cell. Markdown is a text format that is used 
 
 The next thing for you to do is open an example notebook. You can do that by clicking *Open example notebook* in the *File* menu:
 
-[[images/getting started/Default notebook - click open example notebook - annotated.png]]
+[[images/getting-started/Default notebook - click open example notebook - annotated.png]]
 
 You should now see an *open file dialog box* presenting you with the list of example notebooks:
 
-[[images/getting started/Default notebook - example notebooks - annotated.png]]
+[[images/getting-started/Default notebook - example notebooks - annotated.png]]
 
 There's many examples include that show interesting data wrangling and visualization techniques. Let's now open *viz.notebook* as it shows you a selection of the ways you can visualize your data:
 
-[[images/getting started/Viz example notebook - annotated.png]]
+[[images/getting-started/Viz example notebook - annotated.png]]
 
 ## Accessing commands
 
 Use the *File* menu to create, open and save your notebooks:
 
-[[images/getting started/File menu.png]]
+[[images/getting-started/File menu.png]]
 
 You can also use the buttons on the toolbar:
 
