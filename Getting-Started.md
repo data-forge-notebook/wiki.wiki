@@ -38,27 +38,29 @@ After downloading the archive file unpack it to an appropriate folder on your sy
 
 After installing and then running DFN, the first time around you must enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will take a moment to validate your licence and activate itself.
 
-
 ## First startup
 
 After starting DFN the first time you are presented with the default notebook:
 
 [[images/getting-started/Default notebook - annotated.png]]
 
--- screenie of the default notebook. Annotate to show markdown and code cell.
-
 ### Evaluate the notebook
 
--- screenie, click run button
+First thing for you to try after starting DFN is to run the default notebook. To do that you should click the run button:
 
--- try running it
--- screenie, show output
+[[Default notebook - click the run button - annotated.png]]
 
--- edit the markdown cell, what is markdown
--- screenie
+Try changing the code, for example replace `console.log("Hello data analysis in JavaScript!");` with `console.log("I'm getting the hang of this!");`. Now run your updated code and see how the output changes:
 
--- edit the code cell, run the code to test changes
--- screenie
+[[Default notebook - change the code - annotated.png]]
+
+After running the default notebook you'll see output from the code cell displayed in the notebook after the code cell:
+
+[[Default notebook - output generated - annotated.png]]
+
+Now let's try editing the markdown cell. Markdown is a text format that is used for editing rich text. Normally markdown is rendered as rich text, but when you click into a markdown cell you can edit the raw text:
+
+[[Default notebook - edit markdown - annotated.png]]
 
 ## Open an example notebok
 
