@@ -53,7 +53,7 @@ After installing and then running DFN, the first time around you will have to en
 
 After starting DFN the first time you are presented with the default notebook:
 
-![Default notebook](images/getting-started/Default notebook - annotated.png)
+[[images/getting-started/Default notebook - annotated.png]]
 
 -- screenie of the default notebook. Annotate to show markdown and code cell.
 
