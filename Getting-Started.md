@@ -6,7 +6,7 @@ You might also want to watch [the short getting started video](https://www.youtu
 
 If you have any problems that aren't covered in this guide, please email support@data-forge-notebook.com and we'll get you some help ASAP.
 
-Please feel free to make your edits to this page and help us improve it.
+Please feel free to make edits to this page and help us improve it.
 
 To understand more about what's included and how it works please see the [Overview](Overview).
 
@@ -78,7 +78,7 @@ You should now see an *open file dialog box* presenting you with the list of exa
 
 [[images/getting-started/Default notebook - example notebooks - annotated.png]]
 
-There's many examples include that show interesting data wrangling and visualization techniques. Let's now open *viz.notebook* as it shows you a selection of the ways you can visualize your data:
+There's many examples included that show interesting data wrangling and visualization techniques. Let's now open *viz.notebook* as it shows you a selection of the ways you can visualize your data:
 
 [[images/getting-started/Viz example notebook - annotated.png]]
 
@@ -102,7 +102,7 @@ The command palette is a useful way to browse and search for commands and discov
 
 After you have created a notebook you probably want to export it so that you can use it elsewhere.
 
-Through the *Export* menu you can export your code or render it another format like a PDF file:
+Through the *Export* menu you can export your code or render to a format such as a PDF file:
 
 [[images/getting-started/Export menu.png]]
 
@@ -112,7 +112,7 @@ Need more help?
 
 Please read the [wiki](https://github.com/data-forge-notebook/wiki/wiki), check out [The Data Wrangler blog](http://the-data-wrangler.com/), and watch [the YouTube channel](https://www.youtube.com/channel/UCOxw0jy384_wFRwspgq7qMQ).
 
-Questions about [Data-Forge](http://data-forge-js.com/) can be asked [at its Gitter channel](http://data-forge-js.com/). You can log issues about Data-Forge on [its Github page](https://github.com/data-forge/data-forge-ts/issues).
+Questions about [Data-Forge](http://data-forge-js.com/) can be asked [at its Gitter channel](https://gitter.im/data-forge). You can log issues about Data-Forge on [its Github page](https://github.com/data-forge/data-forge-ts/issues).
 
 For those who have purchased Data-Forge Notebook please ask for access to the Slack channel. It's a great way to get interactive help and access the knowledge of other DFN users.
 
