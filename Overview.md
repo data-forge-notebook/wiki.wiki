@@ -1,4 +1,4 @@
-Data-Forge Notebook is developed by Ashley Davis.
+Data-Forge Notebook (DFN) is developed by Ashley Davis.
 
 It is a notebook-style app for data analysis, transformation and visualization in JavaScript for Windows, MacOS and Linux.
 
