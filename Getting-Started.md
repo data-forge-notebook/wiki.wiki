@@ -56,7 +56,9 @@ After running the default notebook you'll see output from the code cell displaye
 
 ### Edit some code
 
-Now try changing the code, for example replace `console.log("Hello data analysis in JavaScript!");` with `console.log("I'm getting the hang of this!");`. Now run your updated code and see how the output changes:
+Now try changing the code, for example replace `console.log("Hello data analysis in JavaScript!");` with `console.log("I'm getting the hang of this!");`. 
+
+Now run your updated code and see how the output changes:
 
 [[images/getting-started/Default notebook - change the code - annotated.png]]
 
@@ -66,67 +68,56 @@ Now let's try editing the markdown cell. Markdown is a text format that is used 
 
 [[images/getting-started/Default notebook - edit markdown - annotated.png]]
 
-## Open an example notebok
+## Open an example notebook
 
--- screenie, show example notebooks
--- screenie, show an example notebook
+The next thing for you to do is open an example notebook. You can do that by clicking *Open example notebook* in the *File* menu:
 
--- try running the whole notebook
--- screenie, global run button
+[[images/getting started/Default notebook - click open example notebook - annotated.png]]
 
--- try running just a portion of the notebook
--- screenie, run until a particular cell
+You should now see an *open file dialog box* presenting you with the list of example notebooks:
 
-## Using npm modules
+[[images/getting started/Default notebook - example notebooks - annotated.png]]
 
--- they are installed for you!
--- show a screenie
+There's many examples include that show interesting data wrangling and visualization techniques. Let's now open *viz.notebook* as it shows you a selection of the ways you can visualize your data:
 
+[[images/getting started/Viz example notebook - annotated.png]]
 
+## Accessing commands
 
-## Basic file commands
+Use the *File* menu to create, open and save your notebooks:
 
--- screenie, shoe menu and toolbar
--- recent files
+[[images/getting started/File menu.png]]
 
-## Subsequent startups
+You can also use the buttons on the toolbar:
 
--- remember most recent notebook
+[[images/getting-started/Toolbar.png]]
 
-## Output and visualization
+Use the button on the toolbar or the hotkey Control/Command+Shift+P to invoke the command palette:
 
--- console.log
--- display
-todo: link to more docs on output/display
-todo: link to more docs on visualizatin
-todo: link to viz example.
+[[images/getting-started/Command palette.png]]
 
-## Loading local files
-
---todo
--- screenie, show example code module
-
-
-## Loading local code modules
-
---todo
--- screenie, show example code module
-
-## Synchronous vs asynchronous coding
-
--- Each cell is async. Use sync or async coding. What ever you want!
-
+The command palette is a useful way to browse and search for commands and discover their hotkeys.
 
 ## Exporting your notebook
 
---todo
+After you have created a notebook you probably want to export it so that you can use it elsewhere.
+
+Through the *Export* menu you can export your code or render it another format like a PDF file:
+
+[[images/getting-started/Export menu.png]]
 
 ## Getting more help
 
--- wiki
--- tdw
--- youtube
--- DF github
--- DF gitter
--- DFN slack
--- screenie, show help menu
+Need more help?
+
+Please read the [wiki](https://github.com/data-forge-notebook/wiki/wiki), check out [The Data Wrangler blog](http://the-data-wrangler.com/), and watch [the YouTube channel](https://www.youtube.com/channel/UCOxw0jy384_wFRwspgq7qMQ).
+
+Questions about [Data-Forge](http://data-forge-js.com/) can be asked [at its Gitter channel](http://data-forge-js.com/). You can log issues about Data-Forge on [its Github page](https://github.com/data-forge/data-forge-ts/issues).
+
+For those who have purchased Data-Forge Notebook please ask for access to the Slack channel. It's a great way to get interactive help and access the knowledge of other DFN users.
+
+In addition there is a wealth of resources and links in the DFN *Help* menu:
+
+[[images/getting-started/Help menu.png]]
+
+Have fun!
