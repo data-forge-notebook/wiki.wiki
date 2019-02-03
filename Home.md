@@ -4,6 +4,7 @@ Please feel free to add new pages or improve existing pages!
 
 * [Overview](overview)
 * [Getting started](getting-started)
+* [How is Data-Forge Notebook different to Juptyr Notebook + IJavaScript?](differences-to-ijavascript)
 * [About](about)
 * [Code evaluation](code-evaluation)
 * [Command line parameters](command-line-parameters)
