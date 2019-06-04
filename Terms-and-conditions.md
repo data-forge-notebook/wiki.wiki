@@ -3,7 +3,7 @@ When you started using Data-Forge Notebook you agreed to the terms and condition
 Your continued use of Data-Forge Notebook is conditional on your acceptance and compliance with these terms. 
 By using Data-Forge Notebook you are bound by these terms. If you disagree with any part of this you may not use Data-Forge Notebook.
 
-This software is provided to you as is and we are not responsible for any harm you make cause to yourself or others by using it.
+This software is provided to you as is and we are not responsible for any harm you may cause to yourself or others by using it.
 
 You may use your Data-Forge Notebook license key on any computer that you own, borrow or rent. 
 You may not allow other people to use your Data-Forge Notebook license key.
