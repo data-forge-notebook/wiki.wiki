@@ -13,5 +13,5 @@ Please reach out.
 
 Please **tell** your friends and colleagues about Data-Forge Notebook!
 
-To learn more about Data-Forge Notebook please visit the landing page: <br>
+Learn more at the landing page: <br>
 [http://www.data-forge-notebook.com](http://www.data-forge-notebook.com/)
