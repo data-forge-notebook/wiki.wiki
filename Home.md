@@ -8,6 +8,8 @@ Please feel free to add new pages or improve existing pages!
 * [About](about)
 * [Code evaluation](code-evaluation)
 * [Command line parameters](command-line-parameters)
+* [Supporters](supporters)
+* [Open source](open-source)
 
 Data-Forge Notebook landing page:<br>
 http://www.data-forge-notebook.com/
