@@ -4,16 +4,16 @@ Prior to launching version 1 over 50 people bought Data-Forge Notebook and there
 
 Thank you all so much.
 
-These are the supported how gave permission to be listed:
+These are the supporters who gave permission to be listed:
 
-Name|Postion/Company|Contact details
-Khursani|Fullstack Software Engineer at Vase
-Cristiano Belloni|Software Engineer at Hya.io		
-Tony Nilsson|
-Paolo Leopardi|Software Developer|https://www.linkedin.com/in/paololeopardi, https://twitter.com/PaoloLeopardi
-Brian Enochson|CTO at The Java Experts,|https://linkedin.com/in/brianeno
-Siva Karasala|UI Developer at Charter Communications|https://twitter.com/SivaKarasala
-Peter Srajer|Senior Data Scientist - Geospatial	at Wellsite Masters
-Matthew Abts|CPA
-Dylan Hall|CTO	at Persee Ventures|http://perseeventures.com
-Eugene Duvenage|Technology and Innovation Specialist|https://www.eugeneduvenage.com, https://twitter.com/
+|Name|Postion/Company|Contact details
+|Khursani|Fullstack Software Engineer at Vase
+|Cristiano Belloni|Software Engineer at Hya.io		
+|Tony Nilsson|
+|Paolo Leopardi|Software Developer|https://www.linkedin.com/in/paololeopardi, https://twitter.com/PaoloLeopardi
+|Brian Enochson|CTO at The Java Experts,|https://linkedin.com/in/brianeno
+|Siva Karasala|UI Developer at Charter Communications|https://twitter.com/SivaKarasala
+|Peter Srajer|Senior Data Scientist - Geospatial	at Wellsite Masters
+|Matthew Abts|CPA
+|Dylan Hall|CTO	at Persee Ventures|http://perseeventures.com
+|Eugene Duvenage|Technology and Innovation Specialist|https://www.eugeneduvenage.com, https://twitter.com/
