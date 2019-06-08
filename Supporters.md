@@ -7,6 +7,7 @@ Thank you all so much.
 These are the supporters who gave permission to be listed:
 
 |Name|Postion/Company|Contact details|
+|---|---|---|
 |Khursani|Fullstack Software Engineer at Vase||
 |Cristiano Belloni|Software Engineer at Hya.io	||	
 |Tony Nilsson||
