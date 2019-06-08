@@ -17,4 +17,4 @@ These are the supporters who gave permission to be listed:
 |Peter Srajer|Senior Data Scientist - Geospatial at Wellsite Masters|
 |Matthew Abts|CPA||
 |Dylan Hall|CTO	at Persee Ventures|http://perseeventures.com|
-|Eugene Duvenage|Technology and Innovation Specialist|https://www.eugeneduvenage.com, https://twitter.com/|
+|Eugene Duvenage|Technology and Innovation Specialist|http://www.eugeneduvenage.com https://twitter.com/|
