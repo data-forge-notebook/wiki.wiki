@@ -7,6 +7,7 @@ This software is provided to you as is and we are not responsible for any harm y
 
 You may use your Data-Forge Notebook license key on any computer that you own, borrow or rent. 
 You may not allow other people to use your Data-Forge Notebook license key.
+You may not use Data-Forge Notebook simultaneously on more than 3 computers at once.
 
 You may request a refund for Data-Forge Notebook within 30 days of purchase if you are not satisfied. 
 You may not use Data-Forge Notebook after you have been refunded.
