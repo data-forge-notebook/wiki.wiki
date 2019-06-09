@@ -38,7 +38,7 @@ Features in this next list are planned and probably coming during the version 1 
 |Automatic updating|
 |Crash reporting|
 
-This next list are features that I'd like to add but a more likely to be added in version 2 (if these features are super important for you please let me know):
+This next list are features that I'd like to add but are more likely to be added in version 2 (if these features are super important for you please let me know):
 
 |Features possibly for version 2|
 |---|
