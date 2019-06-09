@@ -4,7 +4,7 @@ First let's look at what's currently available in the version 1 release:
 
 |Current features in version 1|
 |---|
-|Run JavaScript and TypeScript code|
+|Runs your JavaScript and TypeScript code under Node.js|
 |Node.js v10 is included, no separate download, setup or installation is required|
 |Npm moodules are automatically installed as you type|
 |Reuse your own Node.js code modules|
@@ -45,7 +45,7 @@ This next list are features that I'd like to add but a more likely to be added i
 |Proper support for multiple documents|
 |Be able to collapse/hide cells and output|
 |Allow user integration of JavaScript visualization libraries, such as d3|
-|Browser based coding (not just for Node.js|
+|Browser-based coding (not just for Node.js)|
 |3d visualizations!|
 |Project managements (notebooks, data, additional code)|
 |New mergeable format for notebooks|
