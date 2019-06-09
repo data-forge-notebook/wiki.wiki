@@ -56,6 +56,7 @@ This next list are features that I'd like to add but are more likely to be added
 |Online example gallery - contribute your own example notebooks to help others|
 |Publish public and private notebooks online to share with colleagues|
 |Collaborative editing of notebooks|
+|Add comments notes, comments and annotations to a notebook|
 |Automatic code linting and feedback|
 |More formats for visualization: images, binary data, maths expressions, dates, regular expressions, etc|
 |Be able to plot maths expressions|
