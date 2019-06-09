@@ -17,7 +17,7 @@ First let's look at what's currently available in the version 1 release:
 
 ## Where does Data-Forge Notebook go next? 
 
-Well, essentially it's up to you *the user*. I listen to my users and I prioritise features requested by them. So please drop me an [email](mailto:ashley@codecapers.com.au) and tell me about the features that are important to you.
+Well, essentially it's up to you *the user*. I listen to my users and I prioritise features requested by you. So please drop me an [email](mailto:ashley@codecapers.com.au) and tell me about the features that are important to you.
 
 Features in this next list are planned and probably coming during the version 1 lifecycle:
 
