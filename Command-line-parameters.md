@@ -1,7 +1,7 @@
 Data-Forge Notebook can be started from the command line and supports the following parameters:
 
 ```
-> data-forge-notebook [open-file-path] [options]
+> data-forge-notebook [<open-file-path>] [options]
 ```
 
 `open-file-path` is the optional path of a file to open.
@@ -9,8 +9,8 @@ Data-Forge Notebook can be started from the command line and supports the follow
 The options can also be used:
 
 * `--headless` Start DFN in headless mode with no UI.
-* `--script=<filepath>` Run a **command script** against DFN. This can be used to automate DFN.
-* `--log=<filepath>` Redirect the log file to a particular location.
+* `--script=<script-file-path>` Run a **command script** against DFN. This can be used to automate DFN.
+* `--log=<log-file-path>` Redirect the log file to a particular location.
 
 More command line parameters to be added as needed!
 
