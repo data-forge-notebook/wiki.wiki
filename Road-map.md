@@ -2,7 +2,7 @@ This is the road map of features that are planned for Data-Forge Notebook.
 
 First let's look at what's currently available in the version 1 release:
 
-|Feature|
+|Current features in version 1|
 |---|
 |Run JavaScript and TypeScript code|
 |Node.js v10 is included, no separate download, setup or installation is required|
@@ -20,15 +20,56 @@ Where does Data-Forge Notebook go next? Well, essentially it's up to you *the us
 
 Features in this next list are planned and probably coming during the version 1 lifecycle:
 
-|Feature|
+|User requested features|
+??
+
+
+|Features to be added to version 1|
 |---|
+|Digital signing for MacOS|
+|Be able to download the build from a self-service user portal|
+|Automatic build system for nightly builds|
+|Minimal charting API that can work for regular JS arrays and JSON data|
+|Headless mode and scripting for automation|
 |Visualize maps and geo data|
+|Management of Node.js versions|
+|BYO Node.js version|
+|Management of npm modules|
+|Search within a notebook|
+|Cell editing operations: split, merge, duplicate.|
+|Improved error reporting|
+|Automatic updating|
+|Crash reporting|
+
+This next list are features that I'd like to add but a more likely to be added in version 2 (if these features are super important for you please let me know):
+
+|Features possibly for version 2|
+|---|
+|Proper support for multiple documents|
+|Be able to collapse/hide cells and output|
+|Allow user integration of JavaScript visualization libraries, such as d3|
+|Browser based coding (not just for Node.js|
+|3d visualizations!|
+|Project managements (notebooks, data, additional code)|
+|New mergeable format for notebooks|
+|Additional languages: Flow, CoffeeScript, etc|
+|Online example gallery - contribute your own example notebooks to help others|
+|Publish public and private notebooks online to share with colleagues|
+|Collaborative editing of notebooks|
+|Automatic code linting and feedback|
+|More formats for visualization: images, binary data, maths expressions, regular expressions, etc|
+|Be able to plot maths expressions|
+|Dark theme!|
 |...|
 
-This next list are features that I'd like to add but a more likely to be added in version 2:
-
-
 This next list is the wishlist. Features that are a bit out there and may never make it:
+
+|Wishlist features|
+|---|
+|Creating and editing lazy evaluated data pipelines|
+|Be able to build interactive tutorials from notebooks|
+|Be able to tear-out cells and charts to new dockable windows|
+|...|
 
 
 
