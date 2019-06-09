@@ -38,6 +38,7 @@ Features in this next list are planned and probably coming during the version 1 
 |Improved error reporting|
 |Automatic updating|
 |Crash reporting|
+|Support ESM module imports|
 
 This next list are features that I'd like to add but are more likely to be added in version 2 (if these features are super important for you please let me know):
 
@@ -57,6 +58,7 @@ This next list are features that I'd like to add but are more likely to be added
 |Automatic code linting and feedback|
 |More formats for visualization: images, binary data, maths expressions, regular expressions, etc|
 |Be able to plot maths expressions|
+|Allow local (uncompiled) TypeScript modules to be installed|
 |Dark theme!|
 
 This next list is the wishlist. Features that are a bit out there and may never make it:
