@@ -1,6 +1,8 @@
 Data-Forge Notebook can be started from the command line and supports the following parameters.
 
-* `--default` Start DFN but load only the default notebook (normal behaviour: DFN loads the most recently used notebook).
+* `--headless` Start DFN in headless mode with no UI.
+* `--script=<filepath>` Run a **command script** against DFN. This can be used to automate DFN.
+* `--log=<filepath>` Redirect the log file to a particular location.
 
 More command line parameters to be added as needed!
 
