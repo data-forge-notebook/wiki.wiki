@@ -1,4 +1,4 @@
-This is the road map of features that are planned for Data-Forge Notebook.
+This is the road map of features that are planned for [Data-Forge Notebook](http://www.data-forge-notebook.com/).
 
 First let's look at what's currently available in the version 1 release:
 
@@ -69,5 +69,5 @@ This next list is the wishlist. Features that are a bit out there and may never 
 |Be able to build interactive tutorials from notebooks|
 |Be able to tear-out cells and charts to new dockable windows|
 
-
+Visit the [landing page](http://www.data-forge-notebook.com/) to learn more and watch the product video!
 
