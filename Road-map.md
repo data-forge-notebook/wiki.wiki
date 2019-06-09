@@ -11,9 +11,7 @@ First let's look at what's currently available in the version 1 release:
 |Supports various data formats and databases|
 |Visualization for tables, json data, html, charts and maps|
 |Export to various formats:|
-|Web or markdown - host your notebooks on any server or include them in your blog|
-|JavaScript/Node.js - deploy to your production environment|
-|PNG or PDF files - great for printing student handouts|
+|Web or markdown - host your notebooks on any server or include them in your blog<br>JavaScript/Node.js - deploy to your<br>production environment<br>PNG or PDF files - great for printing student handouts|
 |Save images of individual charts - great for including charts in your blog|
 |Export your generated or transformed data and reuse it however you want|
 |Numerous example notebooks to help you get started|
