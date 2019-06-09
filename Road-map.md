@@ -9,7 +9,7 @@ First let's look at what's currently available in the version 1 release:
 |Npm moodules are automatically installed as you type|
 |Reuse your own Node.js code modules|
 |Supports various data formats and databases|
-|Visualization for tables, json data, html, charts and maps|
+|Visualization for tables, JavaScript and JSON data, HTML and plot charts|
 |Export to various formats:<br>- Web or markdown - host notebooks on a server or include them in your blog<br>- JavaScript/Node.js - deploy to your<br>production environment<br>- PNG or PDF files - great for printing student handouts|
 |Save images of individual charts - great for including charts in your blog|
 |Export your generated or transformed data and reuse it however you want|
