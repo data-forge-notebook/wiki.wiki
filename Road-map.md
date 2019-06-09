@@ -20,10 +20,6 @@ Where does Data-Forge Notebook go next? Well, essentially it's up to you *the us
 
 Features in this next list are planned and probably coming during the version 1 lifecycle:
 
-|User requested features|
-??
-
-
 |Features to be added to version 1|
 |---|
 |Digital signing for MacOS|
