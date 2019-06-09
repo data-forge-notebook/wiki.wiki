@@ -9,7 +9,8 @@ First let's look at what's currently available in the version 1 release:
 |Npm moodules are automatically installed as you type|
 |Reuse your own Node.js code modules|
 |Supports various data formats and databases|
-|Visualization for tables, JavaScript and JSON data, HTML and plot charts|
+|Visualize JavaScript data structures, JSON data, HTML and tabular data|
+|Easily plot charts from your data|
 |Export to various formats:<br>- Web or markdown - host notebooks on a server or include them in your blog<br>- JavaScript/Node.js - deploy to your<br>production environment<br>- PNG or PDF files - great for printing student handouts|
 |Save images of individual charts - great for including charts in your blog|
 |Export your generated or transformed data and reuse it however you want|
@@ -56,7 +57,7 @@ This next list are features that I'd like to add but are more likely to be added
 |Publish public and private notebooks online to share with colleagues|
 |Collaborative editing of notebooks|
 |Automatic code linting and feedback|
-|More formats for visualization: images, binary data, maths expressions, regular expressions, etc|
+|More formats for visualization: images, binary data, maths expressions, dates, regular expressions, etc|
 |Be able to plot maths expressions|
 |Allow local (uncompiled) TypeScript modules to be installed|
 |Dark theme!|
