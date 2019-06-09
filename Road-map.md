@@ -14,7 +14,6 @@ First let's look at what's currently available in the version 1 release:
 |Save images of individual charts - great for including charts in your blog|
 |Export your generated or transformed data and reuse it however you want|
 |Numerous example notebooks to help you get started|
-|Languages: JavaScript or TypeScript.|
 
 Where does Data-Forge Notebook go next? Well, essentially it's up to you *the user*. I listen to my users and I prioritise features requested by them. So please drop me an [email](mailto:ashley@codecapers.com.au) and tell me about the features that are important to you.
 
