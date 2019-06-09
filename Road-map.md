@@ -57,7 +57,6 @@ This next list are features that I'd like to add but are more likely to be added
 |More formats for visualization: images, binary data, maths expressions, regular expressions, etc|
 |Be able to plot maths expressions|
 |Dark theme!|
-|...|
 
 This next list is the wishlist. Features that are a bit out there and may never make it:
 
@@ -66,7 +65,6 @@ This next list is the wishlist. Features that are a bit out there and may never 
 |Creating and editing lazy evaluated data pipelines|
 |Be able to build interactive tutorials from notebooks|
 |Be able to tear-out cells and charts to new dockable windows|
-|...|
 
 
 
