@@ -11,6 +11,7 @@ The options can also be used:
 * `--headless` Start DFN in headless mode with no UI.
 * `--script=<script-file-path>` Run a **command script** against DFN. This can be used to automate DFN.
 * `--log=<log-file-path>` Redirect the log file to a particular location.
+* `--cwd=<directory-path>` Set the current working directory for the DFN session.
 
 More command line parameters to be added as needed!
 
