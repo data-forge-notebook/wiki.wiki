@@ -1,10 +1,14 @@
 v1.0.0
-- Version 1 release after 1 year of development!    
+- Version 1 release after one year of development!
 - Fixed failure to export to code (single file and Node.js project) after moving to proper source-maps for error reporting.
 - Notebooks now record if they 'unsaved', this has allowed the example notebooks to be opened in an 'unsaved' save which means they can be loaded from a readonly file system and the user is forced to save them in a location of their choice if they want to keep any modifications.
 - Added a menu item to the File to create a new window of the application.
 - Added more options for help to the welcome screen.
 - Added application icons.
+- Restarting DFN used to delete the temporary workspace, this isn't really compatible with running multiple instances of DFN so I've removed it. Soon I'll need to change it so that each instance or maybe even each untitled notebook as it's own temporary directory.
+- Start up performance improvements.
+- Added a prototype "command scripting" feature that allows a headless DFN to be automated, I'm using this in the first instance for automated testing.
+
 
 v0.23.1
 - Updated from Electron 5.0.0 to 5.0.2 to fix menus under dark themes in Ubuntu.
