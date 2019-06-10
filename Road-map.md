@@ -50,7 +50,7 @@ This next list are features that I'd like to add but are more likely to be added
 |Allow user integration of JavaScript visualization libraries, such as d3|
 |Browser-based coding (not just for Node.js)|
 |3d visualizations!|
-|Project managements (notebooks, data, additional code)|
+|Project management (notebooks, data, images, additional code modules)|
 |New mergeable format for notebooks|
 |Additional languages: Flow, CoffeeScript, etc|
 |Online example gallery - contribute your own example notebooks to help others|
