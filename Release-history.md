@@ -1,14 +1,15 @@
 v1.0.0
+v1.0.0
 - Version 1 release after one year of development!
 - Fixed failure to export to code (single file and Node.js project) after moving to proper source-maps for error reporting.
-- Notebooks now record if they 'unsaved', this has allowed the example notebooks to be opened in an 'unsaved' save which means they can be loaded from a readonly file system and the user is forced to save them in a location of their choice if they want to keep any modifications.
+- Changed the way that 'unsaved' notebooks are distinguished from 'saved' notebooks. An unsaved notebook (say a newly created notebook or a notebook downloaded in memory from the internet must go through 'save as' to be be saved in the file system).
+- Added support for notebooks loaded from readonly files. This is mainly for the example notebooks in the Linux distribution which are stored in a read only file system. When an attempt is made to save a readonly notebook the 'save as' dialog is invoked so the user can choose another place to save the notebook and not overwrite the original readonly file. Also readonly notebooks can't be evaluated, the user must save them somewhere in order to run them. More work needs to be done on this so that example notebooks work seamlessly out of the box on Linux.
 - Added a menu item to the File to create a new window of the application.
 - Added more options for help to the welcome screen.
 - Added application icons.
 - Restarting DFN used to delete the temporary workspace, this isn't really compatible with running multiple instances of DFN so I've removed it. Soon I'll need to change it so that each instance or maybe even each untitled notebook as it's own temporary directory.
 - Start up performance improvements.
 - Added a prototype "command scripting" feature that allows a headless DFN to be automated, I'm using this in the first instance for automated testing.
-
 
 v0.23.1
 - Updated from Electron 5.0.0 to 5.0.2 to fix menus under dark themes in Ubuntu.
