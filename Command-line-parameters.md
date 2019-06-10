@@ -4,7 +4,7 @@ Data-Forge Notebook can be started from the command line and supports the follow
 > data-forge-notebook [<open-file-path>] [options]
 ```
 
-`open-file-path` is the optional path of a file to open.
+`open-file-path` is the optional path of a notebook file to open.
 
 The options can also be used:
 
