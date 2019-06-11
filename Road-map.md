@@ -71,5 +71,4 @@ This next list is the wishlist. Features that are a bit out there and may never 
 |Be able to build interactive tutorials from notebooks|
 |Be able to tear-out cells and charts to new dockable windows|
 
-Visit the [landing page](http://www.data-forge-notebook.com/) to learn more and watch the product video!
-
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
