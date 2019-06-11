@@ -1,4 +1,4 @@
-Data-Forge Notebook (DFN) is developed by Ashley Davis.
+[Data-Forge Notebook](http://www.data-forge-notebook.com) (DFN) is developed by Ashley Davis.
 
 It is a notebook-style app for data analysis, transformation and visualization in JavaScript for Windows, MacOS and Linux.
 
@@ -45,3 +45,5 @@ To install an npm module, simply require it into your code. The first time you e
 ### Working with the file system
 
 When evaluating your notebook DFN automatically sets the current working directory for the evaluation to be the directory where the notebook is saved. Thus when using Node.js file system functions you can access your files by using paths that are relative to the directory that contains your notebook.
+
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
