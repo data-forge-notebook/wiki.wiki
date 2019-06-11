@@ -11,5 +11,4 @@ Please feel free to add new pages or improve existing pages!
 * [Supporters](supporters)
 * [Open source](open-source)
 
-Data-Forge Notebook landing page:<br>
-http://www.data-forge-notebook.com/
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
