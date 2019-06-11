@@ -16,7 +16,7 @@ First let's look at what's currently available in the version 1 release:
 |Save images of individual charts - great for including charts in your blog|
 |Export your generated or transformed data and reuse it however you want|
 |Numerous example notebooks to help you get started|
-|Code in JavaScript or TypeScript.|
+|Code in JavaScript or TypeScript|
 
 ## Where does Data-Forge Notebook go next? 
 
