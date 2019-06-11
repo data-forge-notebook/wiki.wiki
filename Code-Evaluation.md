@@ -7,3 +7,5 @@
 * You can load your own JavaScript Node.js modules using paths relative to the directory where you saved the notebook.
 * You can use Node.js file system functions to read and write files using paths relative to the directory where you saved the notebook.
 * Code evaluation for each code cell has the current working directory (`process.cwd()`) set to the directory where the notebook file is saved.
+
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
