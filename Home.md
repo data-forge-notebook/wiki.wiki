@@ -1,4 +1,4 @@
-Welcome to the Data-Forge Notebook Wiki
+Welcome to the [Data-Forge Notebook](http://www.data-forge-notebook.com) Wiki
 
 Please feel free to add new pages or improve existing pages!
 
