@@ -6,7 +6,7 @@ First let's look at what's currently available in the version 1 release:
 |---|
 |Runs your JavaScript and TypeScript code under Node.js|
 |Node.js v10 is included, no separate download, setup or installation is required|
-|Npm moodules are automatically installed as you type|
+|Npm modules are automatically installed as you type|
 |Reuse your own Node.js code modules|
 |Supports various data formats and databases|
 |Visualize JavaScript data structures, JSON data, HTML and tabular data|
