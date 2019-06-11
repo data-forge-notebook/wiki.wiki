@@ -1,4 +1,4 @@
-v1.0.0
+> v1.0.0
 - Version 1 release after one year of development!
 - Fixed failure to export to code (single file and Node.js project) after moving to proper source-maps for error reporting.
 - Changed the way that 'unsaved' notebooks are distinguished from 'saved' notebooks. An unsaved notebook (say a newly created notebook or a notebook downloaded in memory from the internet must go through 'save as' to be be saved in the file system).
@@ -366,3 +366,4 @@ The input function now throws an error when a requested input doesn't exist.
 
 Previously it was trying to install built-in modules like 'fs' through npm. I've modified the code so that it now ignores the built-in modules although to start it only ignores 'fs' and I'll add more to the list over time.
 
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
