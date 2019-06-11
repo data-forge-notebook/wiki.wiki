@@ -4,7 +4,8 @@ First let's look at what's currently available in the version 1 release:
 
 |Current features in version 1|
 |---|
-|Runs your JavaScript and TypeScript code under Node.js|
+|Zero configuration, just install and start coding|
+|Runs your code under Node.js|
 |Node.js v10 is included, no separate download, setup or installation is required|
 |Npm modules are automatically installed as you type|
 |Reuse your own Node.js code modules|
@@ -15,6 +16,7 @@ First let's look at what's currently available in the version 1 release:
 |Save images of individual charts - great for including charts in your blog|
 |Export your generated or transformed data and reuse it however you want|
 |Numerous example notebooks to help you get started|
+|Code in JavaScript or TypeScript.|
 
 ## Where does Data-Forge Notebook go next? 
 
