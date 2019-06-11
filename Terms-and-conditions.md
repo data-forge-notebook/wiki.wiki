@@ -1,4 +1,4 @@
-When you started using Data-Forge Notebook you agreed to the terms and conditions in this document. 
+When you started using [Data-Forge Notebook](http://www.data-forge-notebook.com) you agreed to the terms and conditions in this document. 
 
 Your continued use of Data-Forge Notebook is conditional on your acceptance and compliance with these terms. 
 By using Data-Forge Notebook you are bound by these terms. If you disagree with any part of this you may not use Data-Forge Notebook.
@@ -13,3 +13,5 @@ You may request a refund for Data-Forge Notebook within 30 days of purchase if y
 You may not use Data-Forge Notebook after you have been refunded.
 
 We reserve the right to cancel your software licence should you violate these terms.
+
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
