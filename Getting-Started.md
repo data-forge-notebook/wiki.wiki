@@ -1,6 +1,6 @@
 # Getting started with Data-Forge Notebook
 
-Thanks for purchasing Data-Forge Notebook (DFN). This document will help guide through the process of getting started with it.
+Thanks for purchasing [Data-Forge Notebook](http://www.data-forge-notebook.com) (DFN). This document will help guide through the process of getting started with it.
 
 You might also want to watch [the short getting started video](https://www.youtube.com/watch?v=nptEvmrThlo).
 
@@ -121,3 +121,5 @@ In addition there is a wealth of resources and links in the DFN *Help* menu:
 [[images/getting-started/Help menu.png]]
 
 Have fun!
+
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
