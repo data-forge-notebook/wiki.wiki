@@ -1,3 +1,5 @@
+The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
+
 > v1.0.0
 - Version 1 release after one year of development!
 - Fixed failure to export to code (single file and Node.js project) after moving to proper source-maps for error reporting.
