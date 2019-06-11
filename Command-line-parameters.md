@@ -16,3 +16,5 @@ The options can also be used:
 More command line parameters to be added as needed!
 
 If you have need of something please [submit an issue](https://github.com/data-forge-notebook/wiki/issues).
+
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
