@@ -1,4 +1,4 @@
-Occasionaly I get asked the question "how is Data-Forge Notebook different to Jupyter Notebook + IJavaScript?"
+Occasionally I get asked the question "how is [Data-Forge Notebook](http://www.data-forge-notebook.com) different to Jupyter Notebook + IJavaScript?"
 
 Here's my detailed response:
 
@@ -15,3 +15,5 @@ Data-Forge Notebook supports TypeScript and I plan to support other JavaScript-b
 Data-Forge Notebook currently supports c3 for interactive charts, but in the future I'd like to open this up to the community. JavaScript has a rich visualisation ecosystem and you should be able to use any of it with Data-Forge Notebook - that's the future dream I have for it. 
 
 Data-Forge Notebook's key strength is that it just works. You download it, install it then start coding. You don't have to build any code. You don't have to integrate any plugins. You don't even have to manually install any npm modules. It just works and you get coding done.
+
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
