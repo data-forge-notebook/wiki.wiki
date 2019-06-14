@@ -36,7 +36,8 @@ Features in this next list are planned and probably coming during the version 1 
 |Management of Node.js versions|
 |BYO Node.js version|
 |Management of npm modules|
-|Search within a notebook|
+|Inline search for npm modules|
+|Text search within a notebook|
 |Cell editing operations: split, merge, duplicate.|
 |Improved error reporting|
 |Automatic updating|
