@@ -17,6 +17,7 @@ First let's look at what's currently available in the version 1 release:
 |Export your generated or transformed data and reuse it however you want|
 |Numerous example notebooks to help you get started|
 |Code in JavaScript or TypeScript|
+|Headless mode and scripting for automation|
 
 ## Where does Data-Forge Notebook go next? 
 
@@ -31,7 +32,6 @@ Features in this next list are planned and probably coming during the version 1 
 |Be able to download the build from a self-service user portal|
 |Automatic build system for nightly builds|
 |Minimal charting API that can work for regular JS arrays and JSON data|
-|Headless mode and scripting for automation|
 |Visualize maps and geo data|
 |Management of Node.js versions|
 |BYO Node.js version|
