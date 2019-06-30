@@ -1,5 +1,24 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.1.0
+- Added MACD example to the financial indicators example notebook.
+- Added a menu item that allows a user to deactivate Data-Forge Notebook on the computer.
+- Now using a DNS redirect to link to the getting started video so that I can upgrade the video later.
+- Added an annotation to prompt a new user to open the intro notebook.
+- Added a link in the Help menu to the Node.js docs.
+- Fixed issue with web exports to allow them to work when published to GitHub pages.
+- Added improved fonts to web exports.
+- Fixes for wide (horizontally scrolling) code and output cells in the editor and web exports.
+- Fixed issue with border alignment between output cells in web exports.
+- Removed the "Source Code Pro" font from code cells for web exports. Now just using the default Monaco Editor font.
+- Web exports are no longer obfuscated/minified.
+- Restructured the compiler framework to support separate language pathways. This has allowed me to separate code generation for JavaScript and TypeScript.
+- Introduced the Babel compiler to preprocess JavaScript code prior to evaluation. This is primarily to support ESM module imports, but also allows all the latest greatest JavaScript features to be used.
+- Refactored most of the export tasks into background jobs for better UI performance during exports.
+- The TypeScript compiler now targets ES2017 for native async/await code. This substantially simplifies the generated JavaScript code.
+- Fixed issues with TypeScript compilation that was causing module imports not to work.
+- TypeScript typedefs are now always installed so that intellisense can work for JavaScript as well as TypeScript.
+
 > v1.0.0
 - Version 1 release after one year of development!
 - Fixed failure to export to code (single file and Node.js project) after moving to proper source-maps for error reporting.
