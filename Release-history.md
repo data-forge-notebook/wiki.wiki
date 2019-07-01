@@ -18,6 +18,8 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
 - The TypeScript compiler now targets ES2017 for native async/await code. This substantially simplifies the generated JavaScript code.
 - Fixed issues with TypeScript compilation that was causing module imports not to work.
 - TypeScript typedefs are now always installed so that intellisense can work for JavaScript as well as TypeScript.
+- Fixed an issue on PC where it was possible for DFN to use the installed version of npm instead of the bundle version which can lead to a version mismatch between Node.js and npm in some cases.
+- Removed the npm general install that was happening whenever a notebook was created, opened or saved as. The intent of this was making the application bullet proof, if you had a npm module listed in your package.json it would automatically get installed, but it turns out to be very slow and most of the time it's unncessary so I'm taking it out for the moment (it might return later if I could find a way to make it fast).
 
 > v1.0.0
 - Version 1 release after one year of development!
