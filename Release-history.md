@@ -1,5 +1,34 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.2.1 (MacOS only patch release)
+- Fixed issue with the -psn argument that has been passed in by MacOS. Reported by Brian Johnson.
+- Fixed an issue with line endings for MacOS and Linux in the TypeScript code generator. Issue reported by Brian Johnson.
+
+> v1.2.0
+- Removed creation of hidden window on start up, this is unecessary because it isn't needed until a notebook is created or opened. This improves startup performance slightly.
+- Now have progress reporting for the async notebook background initialization and tasks that are being performed in the background by the hidden window.
+- Restructured progress reporting to now report all npm module installation during notebook creating, loading, code evaluation and export.
+- Made improvements to the progress reporting UI.
+- Added opt in performance statistics collection that will help us understand and improve performance.
+- Now optionally recording performance of all sorts of tasks (start time, open notebook, export notebook, etc) to understand where DFN needs performance improvements.
+- Moved remaining export jobs (export web and markdown) to background jobs so they don't block the UI.
+- New example notebook: Computing speed of a person based on distance and time between server pings, contributed by Rory Dungan.
+- Fixed annoying automated scrolling issues (aka the jumpy scrollbar) when editing code cell (especially large code cells that go off the screen).
+- Fixed problems reporting errors from the hidden window (where background jobs happen so as not to lock up the UI).
+- Performance improvements to the code evaluator so that code evaluation starts more quickly after clicking the Run button.
+- The app now distinguishes between background jobs that were directly initiated by the user (eg code evaluation or code export) and those that weren't directly initiated (eg background notebook initialisation and automatic npm module installs). Now when you go to quit the app it only asks for you confirmation when there is a directly initiated background job in process, eg you are evaluating code, are you sure you want to quit?
+- Removed a complete separate copy of the Monaco Editor code. This saves quite a bit of space!
+- Fixed a small issue where installation of an npm module was being reported twice in the progress popup.
+- Moved the code for automatic npm installation (while you type code) to a background job for better performance in the UI.
+- Improved error message displayed to user when async background initialization for a notebook has failed.
+- Changed the way messages and errors (toasts) are displayed so that multi-line messages work.
+- Improved UI for notifications and notification action buttons.
+- Improvements to the command palette:
+    - Removed the limit of displayed commands in the command palette after discovering that a search can cause relevant commands not to be listed.
+    - The command palette is now searched by exact match rather than fuzzy match and this makes it easier to find relevant search results.
+    - Fixed a problem navigating the command palette using the arrow keys, you could select an item in the list that was offscreen. Now it automatically scrolls the offscreen item into view.
+    - Revised the layout and content of the command palette to make it give more information and be easier to read.
+
 > v1.1.0
 - Added MACD example to the financial indicators example notebook.
 - Added a menu item that allows a user to deactivate Data-Forge Notebook on the computer.
