@@ -1,5 +1,26 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.3.0
+- Updated Monaco Editor to the latest code.
+- Updated Monaco code fixes a hang in Monaco Editor when loading a notebook with a large amount of TypeScript type definitions.
+- Added proper support for tracking a notebook's asynchronous operations.  The evaluation of each cell now awaits completion of that cell's async operations before moving on to evaluate the next cell.
+- The TypeScript config file is now generated (if not existing) or loaded from (when existing) tsconfig.json next to the saved notebook.
+- The Babel config file is now generated (if not existing) or loaded from (when existing) .babelrc next to the saved notebook.
+- Fixes to Node.js local path so that version number doesn't have to be repeated.
+- Fixed issues with npm caching which means that npm modules install much faster when installed from the cache (eg the second time a module is installed is much faster). Using the --prefer-offline flag. This makes it much quicker to create a new notebook because required modules (eg those required for Babel or TypeScript) are installed much more quickly the second time a new notebook is created.
+- Now invoking npm only once for multiple module installs. This makes it faster to start work after creating, saving or opening a notebook. Npm installs are still very slow however, I'm considering changing to yarn in the future.
+- Now attempting to install peer dependencies and typedefs for npm modules that may have those. This offers a performance improvement for creating, saving or opening a notebook.
+- Significantly restructured the progress reporting mechanism that let's user know what background jobs are in progress. This is much more reliable now.
+- Fixed a bug with 'save as' that was causing a hang. The message being sent to the hidden window to start the notebook init background task was being dropped because it was being received by the hidden window after it had been created but before the appropriate event handler had been installed.
+- The popup progress reporter now contains a tree of "jobs" so you can see how they are related hierarchically.
+- Background notebook initialisation is now tolerant for notebooks with missing or badly named npm modules. These errors are no longer reported when you load the notebook, but they are still reported when you evaluate the notebook.
+- When opening a recent notebook that no longer exists only a single error notification is displayed now, instead of the two previously displayed.
+- Restructured the way default modules and user modules are installed so that they are done in parallel for faster creating, saving and opening of notebooks.
+- Restructured evaluation code for better progress reporting and immediate feedback on the run/stop button.
+- Added better progress reporting for tasks performed while evaluating code.
+- Now installing peer dependencies and TypeScript type definitions in parallel for better performance in creation, saving, opening and evaluation of notebooks.
+- Bumped up the time before doing an automatic npm install from 1s to 5s. It seemed to sensitive.
+
 > v1.2.1 (MacOS only patch release)
 - Fixed issue with the -psn argument that has been passed in by MacOS. Reported by Brian Johnson.
 - Fixed an issue with line endings for MacOS and Linux in the TypeScript code generator. Issue reported by Brian Johnson.
