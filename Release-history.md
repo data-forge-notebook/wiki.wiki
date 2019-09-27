@@ -1,5 +1,28 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.4.0
+
+- Fixed accelerator keys for menus on Windows. Alt+F can now be use to open the File menu, Alt+E for the Editor menu and so forth.
+- Fixed issue with updating notebook UI state after aborting code evaluation.
+- Fixed broken markdown export.
+- Now downloading the additional Nightmare/Electron modules after DFN is installed. 
+    - The download is done in a hidden Electron window (the new global worker) so as not to negatively impact the main process and notebook editor window.
+    - While downloading this package Export to PDF, PNG and markdown feature are unavailable until the download has completed.
+- Various performance optimizations for startup time.
+- Improved performance when creating or opening a notebook. Also improved performance when doing a 'save as'.
+    - The next notebook worker is now preallocated.
+    - The next evaluation engine is now preallocated. This makes it quicker to abort evaluation and connect to the new evaluation engine.
+- Untitled notebooks now have their own temporary project directory. They used to share this directory, now they have their own separate isolated directory so that packages don't overlap.
+- Templates for new projects are now pre-created at startup. Creating a new notebook is now just copying a template project (instead of using npm) that is indexed by a manifest files, so it is much quicker now to create a new notebook.
+    - This also means new notebooks can be created offline.
+- Multiple editor windows in the same process are now supported. This makes it quicker to create a new editor window once DFN is already started and makes more efficient use of system resources.
+- I've re-added the general npm install (removed for better performance), but only when package.json exists but node_modules doesn't.
+- Fixes for the Linux build:
+    - Example notebooks are now copied to the temporary directory. They weren't working properly when running from the app's read-only file system on Linux, so now they are copied to the DFN temporary directory which is read-write.
+- DFN editor windows are now preallocated for so it's much quicker to open a new window.
+- Replaced electron-settings module with my own code for managing settings, electron-settings was fighting with itself when writing the settings files and occasionally this would result in lost settings. Wasn't a common problem until I added support for multiple windows to DFN and the problem started happening pretty frequently.
+- When loading a new notebook (or saving as) code evaluation is now stopped and the old notebook jobs are now cleared out.
+
 > v1.3.0
 - Updated Monaco Editor to the latest code.
 - Updated Monaco code fixes a hang in Monaco Editor when loading a notebook with a large amount of TypeScript type definitions.
