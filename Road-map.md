@@ -27,6 +27,7 @@ Features in this next list are planned and probably coming during the version 1 
 
 |Features to be added to version 1|
 |---|
+|Portable versions of installers|
 |Continued attention to good performance: reduced start up time, reduced bundle size and UI responsiveness|
 |Digital signing for MacOS|
 |Be able to download the build from a self-service user portal|
