@@ -7,5 +7,8 @@
 * You can load your own JavaScript Node.js modules using paths relative to the directory where you saved the notebook.
 * You can use Node.js file system functions to read and write files using paths relative to the directory where you saved the notebook.
 * Code evaluation for each code cell has the current working directory (`process.cwd()`) set to the directory where the notebook file is saved.
+* Use the `await` keyword to make cell evaluation wait for an promise-based asynchronous operation to complete before continuing.
+* The code elevator tracks all asynchronous operations so even when you don't use the `await` keyword subsequent cells aren't evaluated until async operations in the current cell have completed.
+
 
 [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
