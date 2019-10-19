@@ -5,9 +5,8 @@
 * NPM modules can be used, they are automatically installed the first time you run the code.
 * NPM modules are installed in the same directory where you saved the notebook.
 * You can load your own JavaScript Node.js modules using paths relative to the directory where you saved the notebook.
-* You can use Node.js file system functions to read and write files using paths relative to the directory where you saved the notebook.
+* You can use Node.js file system functions to read and write files using paths relative to the directory where you saved the notebook, for example to load a file foo.csv that is stored next to the notebook use the path `./foo.csv`.
 * Code evaluation for each code cell has the current working directory (`process.cwd()`) set to the directory where the notebook file is saved.
-* You can load files using paths relative to the saved location of the notebook, for example to load a file foo.csv that is stored next to the notebook use the path `./foo.csv`.
 * Use the `await` keyword to make cell evaluation wait for an promise-based asynchronous operation to complete before continuing.
 * The code elevator tracks all asynchronous operations so even when you don't use the `await` keyword subsequent cells aren't evaluated until async operations in the current cell have completed.
 
