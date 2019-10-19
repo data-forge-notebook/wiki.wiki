@@ -7,7 +7,7 @@ Please feel free to add new pages or improve existing pages!
 * [How is Data-Forge Notebook different to Juptyr Notebook + IJavaScript?](differences-to-ijavascript)
 * [About](about)
 * [Code evaluation](code-evaluation)
-* [Visualizating data](visualizing-data)
+* [Visualizing data](visualizing-data)
 * [Command line parameters](command-line-parameters)
 * [Supporters](supporters)
 * [Open source](open-source)
