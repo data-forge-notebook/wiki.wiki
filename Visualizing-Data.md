@@ -25,7 +25,7 @@ We can use it to visualize JavaScript arrays:
 const data = [1, 2, 3, 4];
 display(data);
 ```
-![Data](images\visualizing-data\cell_5_output_1.png)
+![Data](images/visualizing-data/cell_5_output_1.png)
 ## JavaScript object
 
 We can also use the `display` function to visualize JavaScript objects:
@@ -34,7 +34,7 @@ We can also use the `display` function to visualize JavaScript objects:
 const data = { A: 1, B: "hello" };
 display(data);
 ```
-![Data](images\visualizing-data\cell_7_output_1.png)
+![Data](images/visualizing-data/cell_7_output_1.png)
 ## JavaScript object as table
 
 We can use `display.table` to visualize a JavaScript object as tabular data:
@@ -108,7 +108,7 @@ require('data-forge-plot');
 const data = await dataForge.readFile("./example.csv").parseCSV();
 display(data.plot());
 ```
-![Chart](images\visualizing-data\cell_20_output_1.png)
+![Chart](images/visualizing-data/cell_20_output_1.png)
 ## More charts!
 
 Want to see more charts?
