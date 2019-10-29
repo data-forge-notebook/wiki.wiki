@@ -1,5 +1,31 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.5.0
+
+- Restructured the main process to include a separate loading and setup screen.
+- Updated to Electron v6.0.10.
+- Changed hot key Cmd/Ctrl + Shift + N to new window.
+- Allocated new hot key Cmd/Ctrl + T to "New TypeScript notebook".
+- Fixed syntax highlighting in TypeScript notebooks exported to PNG, PDF and markdown.
+- Fixed syntax highlighting in notebooks exported to PDF.
+- Got per-cell async tracking working! A cell continues to evaluate and show its progress spinner until all async operations have completed.
+- Fixed an issue with settings. If the settings file is broken or corrupted it would cause an error starting DFN, it can now tolerate a broken settings file and reset it to defaults.
+- Fixed broken notebook save that was always triggering 'save as' and unnecessarily querying the user for file name.
+- Fixed an issue causing an error if a notebook is evaluated too quickly after being quickly, for example while the Babel or TypeScript packages are being installed.
+- Enabled the global progress spinner while a new project is being created, this locks you out of evaluating a notebook (or doing anything else with it) before it is ready.
+- Now suppressing notebook-related commands and hotkeys while a notebook is being loaded. This state doesn't last very long, but it delays notebook commands can't be run until the notebook is ready. This fixes race conditions with commands that could otherwise be run slightly too early. 
+- Fixed issues with window position reset when opening new application windows.
+- Got rid of window position persistence, this doesn't work well now that the application allows multiple windows.
+- New windows are now cascaded.
+- Fixed color of cell "Evaluating" label when an errored cell is being evaluated - it doesn't need to continue to be red to indicate an error, although there might have been an error on the previous evaluation we don't yet know if the new evaluation will result in an error.
+- Restructured the welcome screen to put recent files at the top and make better use of screen real estate. 
+- Added new function `display.text` to display formatted text in cell output.
+- Added TypeScript type definitions for `display.text` and existing functions `display.html`, `display.chart` and `display.table`. These were added so that intellisense works correctly for them when editing a notebook.
+- Now when evaluating a partial notebook only the output/errors for the cells being evaluated are replaced and outputs and errors for remaining cells are not cleared.
+- Added hotkey help to toolbar menus for creating new cells.
+- Unhandled errors and unhandled rejected promises are now displayed within the notebook.
+- Added some new example notebooks for Node.js streams.
+
 > v1.4.0
 
 - Fixed accelerator keys for menus on Windows. Alt+F can now be use to open the File menu, Alt+E for the Editor menu and so forth.
