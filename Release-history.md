@@ -1,5 +1,22 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.6.0
+
+- Fixed issue restarting the evaluation engine after it was manually stopped.
+- Changed the output cap from 100 to 1000. Your notebook can log 1000 things now before output is disabled.
+- Out of memory errors are now handled and an error is displayed in the notebook against the cell which caused the problem.
+- Fixed spurious errors coming from an evaluation engine after a fatal error.
+- Added functions display.markdown and display.json for rendering markdown and json data.
+- DFN now handles display of a circular data structure with a better error.
+- Added links to the Help menu to the wiki doc on Visualizating data.
+- Now merging using source maps from generated and compiled code so that callstacks can be properly translated for errors in a notebook.
+- Improvements to translated error messages and stack traces for errors displayed in the notebook.
+- Fixed the command File / Open in Explorer, it was opening to the parent directory of the notebook and not the notebook. Now it correctly opens Explorer/Finder and selects the notebook.
+- Fixed spurious issues in the TypeScript compiler. This didn't stop a TypeScript notebook from being evaluated, but it did clutter the notebook output with unnecessary errors.
+- Small update to 'save as' feature, the file save dialog now defaults to the directory of the current notebook.
+- I found a notebook (one that opens a connection to a Mongodb database) that hangs the sync tracking because it leaves an async operation open. I've completely rejigged the async support so that it doesn't force async operations for cells to complete in order, this seemed a bit artificial anyway and works differently in Node.js when the notebook is exported. I am now managing a separate async context for each cell, this means that async operations for cells can run in parallel now and the ID of the async context is used to figure which cell is executing for the purposes of error reporting. This change allowed me to significantly simplify the async tracking code in the evaluation engine.
+- Fixed location of the "insert cell" popup menu in the toolbar so that it doesn't conflict with the scroll position of the notebook.
+
 > v1.5.0
 
 - Restructured the main process to include a separate loading and setup screen.
