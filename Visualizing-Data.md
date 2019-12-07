@@ -175,14 +175,10 @@ const data = await daki.readJson("./example.json");
 display.plot(data);
 ```
 ![Chart](images/visualizing-data/cell_32_output_1.png)
-## More charts!
 
-Want to see more charts?
-
-[Click here to see the charts example](http://open-example=charts.notebook).
 ## More coming soon!
 
-More visualization are coming in future editions of Data-Forge Notebook, for example:
+More visualization are coming in future editions of Data-Forge Notebook, for example I'm considering:
 - Geographic data
 - Images
 - Node.js buffers
