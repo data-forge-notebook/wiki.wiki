@@ -1,5 +1,13 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.6.2
+- Updated from Node.js v10.51.3 to v12.15.0 
+- Fixed an issue in the async operation tracker that was not aware that when a subsequent cell resolves an async operation in an earlier cell hanging evaluation of the notebook.
+- Enabled periodic forced garbage collection to ensure that async operations are cleaned up in short order.
+
+> v1.6.1
+- Fixed TypeScript engine to bring it into line with changes (from 1.6.0) to the JavaScript engine for cell by cell asynchronous operation tracking.
+
 > v1.6.0
 
 - Fixed issue restarting the evaluation engine after it was manually stopped.
