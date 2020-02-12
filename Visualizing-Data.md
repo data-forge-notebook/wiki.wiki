@@ -60,7 +60,7 @@ display.table(data);
 | 1         | 2   | Computer! |
 ## JSON data
 
-Use `display.json` to render textual JSON data without having to parse it.
+Use `display.json` to render textual JSON data.
 
 ```javascript
 const data = '[ { "A": 1, "B": "Hello" }, { "A": 2, "B": "Computer!" } ]';
@@ -76,7 +76,6 @@ const data = "<h1>This is HTML</h1>";
 display.html(data);
 ```
 <h1>This is HTML</h1>
-
 ## Markdown!
 
 Use `display.markdown` to render formatted markdown to cell output.
@@ -102,11 +101,11 @@ This is some preformatted text with newlines baked in :)
 ```
 ## Preview data from CSV file
 
-Use the simple `daki` library to read CSV and preview with the `display.table` function.
+Use the [datakit](https://www.npmjs.com/package/datakit) library to read CSV and preview with the `display.table` function.
 
 ```javascript
-const daki = require('daki');
-const data = await daki.readCsv("./example.csv");
+const datakit = require('datakit');
+const data = await datakit.readCsv("./example.csv");
 display.table(data.slice(0, 5));
 ```
 | __index__ | Name | Sex | Age | Height (in) | Weight (lbs) |
@@ -118,11 +117,11 @@ display.table(data.slice(0, 5));
 | 4         | Elly | F   | 30  | 66          | 124          |
 ## Preview data from JSON file
 
-Use the simple `daki` library to read JSON and preview with the `display.table` function.
+Use the [datakit](https://www.npmjs.com/package/datakit) library to read JSON and preview with the `display.table` function.
 
 ```javascript
-const daki = require('daki');
-const data = await daki.readJson("./example.json");
+const datakit = require('datakit');
+const data = await datakit.readJson("./example.json");
 display.table(data.slice(0, 3));
 ```
 | __index__ | Name | Sex | Age | Height (in) | Weight (lbs) |
@@ -160,25 +159,24 @@ display.plot(data);
 ![Chart](images/visualizing-data/cell_29_output_1.png)
 ## Load and plot CSV and JSON data!
 
-Easily load and plot CSV and JSON data with help of [daki](https://www.npmjs.com/package/daki) on npm.
+Easily load and plot CSV and JSON data with help of [datakit](https://www.npmjs.com/package/daki) on npm.
 
 ```javascript
-const daki = require('daki');
+const datakit = require('datakit');
 const data = await daki.readCsv("./example.csv");
 display.plot(data);
 ```
 ![Chart](images/visualizing-data/cell_31_output_1.png)
 
 ```javascript
-const daki = require('daki');
+const datakit = require('datakit');
 const data = await daki.readJson("./example.json");
 display.plot(data);
 ```
 ![Chart](images/visualizing-data/cell_32_output_1.png)
-
 ## More coming soon!
 
-More visualization are coming in future editions of Data-Forge Notebook, for example I'm considering:
+More visualization are coming in future editions of Data-Forge Notebook, for example:
 - Geographic data
 - Images
 - Node.js buffers
