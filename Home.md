@@ -8,6 +8,7 @@ Please feel free to add new pages or improve existing pages!
 * [About](about)
 * [Code evaluation](code-evaluation)
 * [Visualizing data](visualizing-data)
+* [Support for asynchronous coding](asynchronous-coding)
 * [Command line parameters](command-line-parameters)
 * [Supporters](supporters)
 * [Open source](open-source)
