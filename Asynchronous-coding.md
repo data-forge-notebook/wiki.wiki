@@ -1,4 +1,4 @@
-* Data-Forge Notebook (DFN) supports asynchronous coding in JavaScript and TypeScript.
+* Data-Forge Notebook (DFN) supports [evaluation](code-evaluation) of asynchronous code in JavaScript and TypeScript.
 * Each code cell is automatically wrapped in an asynchronous function. This means you can use the `await` keyword directly in any code cell.
 * When a code cell starts executing it is placed in the _evaluating_ state. This is indicated in the notebook editor with an animated busy indicator in the middle of the cell. 
 * A code cell remains in the _evaluating_ state until all its asynchronous operations have terminated.
