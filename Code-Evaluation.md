@@ -12,6 +12,6 @@
 * Code evaluation for each code cell has the current working directory (`process.cwd()`) set to the directory where the notebook file is saved.
 * Use the `await` keyword to make cell evaluation wait for an promise-based asynchronous operation to complete before continuing.
 * The code elevator tracks all asynchronous operations so even when you don't use the `await` keyword subsequent cells aren't evaluated until async operations in the current cell have completed.
-
+* Evaluation of your notebook will _hang_ if your code hangs. If it happens stop evaluation manually by clicking the stop button.
 
 [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
