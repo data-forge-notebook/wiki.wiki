@@ -1,7 +1,8 @@
 
 * Data-Forge Notebook evaluates the code in your notebook using Node.js. 
 * You can use any code that you would normally use in Node.js.
-* To be evaluated your notebook is concatenated into a single JavaScript file. 
+* [Asynchronous coding](asynchronous-coding) is supported.
+* Prior to evaluation your notebook is concatenated into a single JavaScript file. 
 * TypeScript notebooks are automatically compiled to JavaScript before evaluation.
 * JavaScript notebooks are automatically compiled using Babel, this allows you to use all the latest features of JavaScript and the code is compiled to backward compatible JavaScript.
 * NPM modules can be used, they are automatically installed the first time you run the code.
