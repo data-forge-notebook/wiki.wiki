@@ -1,5 +1,9 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.6.3
+- Fixed issues with checking for the existence of npm modules. This was causing the knex module to fail to install (and probably many other npm modules as well).
+
+
 > v1.6.2
 - Updated from Node.js v10.51.3 to v12.15.0 
 - Fixed an issue in the async operation tracker that was not aware that when a subsequent cell resolves an async operation in an earlier cell hanging evaluation of the notebook.
