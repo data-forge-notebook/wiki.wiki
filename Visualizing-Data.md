@@ -31,7 +31,7 @@ const data = [1, 2, 3, 4];
 display(data);
 ```
 
-![array](images/visualizing-data/cell_5_output_1.png)
+![array](images\cell_5_output_1.png)
 
 ## JavaScript object
 
@@ -43,7 +43,7 @@ const data = { A: 1, B: "hello" };
 display(data);
 ```
 
-![object](images/visualizing-data/cell_7_output_1.png)
+![object](images\cell_7_output_1.png)
 
 ## JavaScript object as table
 
@@ -85,7 +85,7 @@ const data = '[ { "A": 1, "B": "Hello" }, { "A": 2, "B": "Computer!" } ]';
 display.json(data);
 ```
 
-![json](images/visualizing-data/cell_13_output_1.png)
+![json](images\cell_13_output_1.png)
 
 ## HTML!
 
@@ -176,7 +176,7 @@ const data = [50, 20, 10, 40, 15, 25];
 display.plot(data);
 ```
 
-![Chart](images/visualizing-data/cell_25_output_1.png)
+![Chart](images\cell_25_output_1.png)
 
 ### Plot arrays of JavaScript objects
 
@@ -186,7 +186,7 @@ const data = [{ D1: 50, D2: 30 }, { D1: 20, D2: 200 }, { D1: 10, D2: 100 }, { D1
 display.plot(data);
 ```
 
-![Chart](images/visualizing-data/cell_27_output_1.png)
+![Chart](images\cell_27_output_1.png)
 
 ## Plot by column!
 
@@ -199,7 +199,7 @@ const data = {
 display.plot(data);
 ```
 
-![Chart](images/visualizing-data/cell_29_output_1.png)
+![Chart](images\cell_29_output_1.png)
 
 ## Load and plot CSV and JSON data!
 
@@ -212,7 +212,7 @@ const data = await datakit.readCsv("./example.csv");
 display.plot(data);
 ```
 
-![Chart](images/visualizing-data/cell_31_output_1.png)
+![Chart](images\cell_31_output_1.png)
 
 
 ```javascript
@@ -221,7 +221,7 @@ const data = await datakit.readJson("./example.json");
 display.plot(data);
 ```
 
-![Chart](images/visualizing-data/cell_32_output_1.png)
+![Chart](images\cell_32_output_1.png)
 
 ## Visualize geographic data
 
@@ -240,7 +240,7 @@ display.geo({
 });
 ```
 
-![geo](images/visualizing-data/cell_34_output_1.png)
+![geo](images\cell_34_output_1.png)
 
 ## More charts!
 
@@ -251,7 +251,7 @@ Want to see more charts?
 ## More coming soon!
 
 More visualization are coming in future editions of Data-Forge Notebook, for example:
-- Geographic data
+
 - Images
 - Node.js buffers
 - Vectors, matrices and maths formulas
