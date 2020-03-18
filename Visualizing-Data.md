@@ -3,22 +3,18 @@ This markdown was exported from [Data-Forge Notebook](http://www.data-forge-note
 # Examples of visualization
 
 There's many ways to visualize your data in Data-Forge Notebook, lets look at a few here.
-
 ## Plain ole' console logging
 
 Use `console.log` to output whatever you want:
-
 
 ```javascript
 const data = "Whatever you want to log!";
 console.log(data);
 ```
-
 ```
 Whatever you want to log!
 
 ```
-
 ## JavaScript array
 
 We can use the `display` function for formatted data visualization. 
@@ -31,7 +27,7 @@ const data = [1, 2, 3, 4];
 display(data);
 ```
 
-![array](images\cell_5_output_1.png)
+![Data](images/visualizing-data/cell_5_output_1.png)
 
 ## JavaScript object
 
@@ -43,7 +39,7 @@ const data = { A: 1, B: "hello" };
 display(data);
 ```
 
-![object](images\cell_7_output_1.png)
+![Data](images/visualizing-data/cell_7_output_1.png)
 
 ## JavaScript object as table
 
@@ -85,7 +81,7 @@ const data = '[ { "A": 1, "B": "Hello" }, { "A": 2, "B": "Computer!" } ]';
 display.json(data);
 ```
 
-![json](images\cell_13_output_1.png)
+![Data](images/visualizing-data/cell_13_output_1.png)
 
 ## HTML!
 
@@ -176,7 +172,7 @@ const data = [50, 20, 10, 40, 15, 25];
 display.plot(data);
 ```
 
-![Chart](images\cell_25_output_1.png)
+![Chart](images/visualizing-data/cell_25_output_1.png)
 
 ### Plot arrays of JavaScript objects
 
@@ -185,11 +181,8 @@ display.plot(data);
 const data = [{ D1: 50, D2: 30 }, { D1: 20, D2: 200 }, { D1: 10, D2: 100 }, { D1: 40, D2: 400 }];
 display.plot(data);
 ```
-
-![Chart](images\cell_27_output_1.png)
-
+![Chart](images/visualizing-data/cell_27_output_1.png)
 ## Plot by column!
-
 
 ```javascript
 const data = {
@@ -212,7 +205,7 @@ const data = await datakit.readCsv("./example.csv");
 display.plot(data);
 ```
 
-![Chart](images\cell_31_output_1.png)
+![Chart](images/visualizing-data/cell_31_output_1.png)
 
 
 ```javascript
@@ -221,7 +214,7 @@ const data = await datakit.readJson("./example.json");
 display.plot(data);
 ```
 
-![Chart](images\cell_32_output_1.png)
+![Chart](images/visualizing-data/cell_32_output_1.png)
 
 ## Visualize geographic data
 
@@ -240,13 +233,7 @@ display.geo({
 });
 ```
 
-![geo](images\cell_34_output_1.png)
-
-## More charts!
-
-Want to see more charts?
-
-[Click here to see the charts example](http://open-example=charts.notebook).
+![geo](images/visualizing-data/cell_34_output_1.png)
 
 ## More coming soon!
 
