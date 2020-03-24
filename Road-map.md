@@ -6,12 +6,14 @@ First let's look at what's currently available in the version 1 release:
 |---|
 |Zero configuration, just install and start coding|
 |Runs your code under Node.js|
-|Node.js v10 is included, no separate download, setup or installation is required|
+|Node.js v12 is included, no separate download, setup or installation is required|
 |Npm modules are automatically installed as you type|
 |Reuse your own Node.js code modules|
 |Supports various data formats and databases|
 |Visualize JavaScript data structures, JSON data, HTML and tabular data|
-|Easily plot charts from your data|
+|Simple API for reading and writing data files|
+|Simple API for plot charts from your data|
+|Simple API to visualize geographic coordinates and GeoJSON|
 |Export to various formats:<br>- Web or markdown - host notebooks on a server or include them in your blog<br>- JavaScript/Node.js - deploy to your<br>production environment<br>- PNG or PDF files - great for printing student handouts|
 |Save images of individual charts - great for including charts in your blog|
 |Export your generated or transformed data and reuse it however you want|
@@ -32,18 +34,14 @@ Features in this next list are planned and probably coming during the version 1 
 |Digital signing for MacOS|
 |Be able to download the build from a self-service user portal|
 |Automatic build system for nightly builds|
-|Minimal charting API that can work for regular JS arrays and JSON data|
-|Visualize maps and geo data|
 |Management of Node.js versions|
 |BYO Node.js version|
 |Management of npm modules|
 |Inline search for npm modules|
 |Text search within a notebook|
 |Cell editing operations: split, merge, duplicate.|
-|Improved error reporting|
 |Automatic updating|
 |Crash reporting|
-|Support ESM module imports|
 |Allow local (uncompiled) TypeScript modules to be imported into a notebook|
 
 This next list are features that I'd like to add but are more likely to be added in version 2 (if these features are super important for you please let me know):
