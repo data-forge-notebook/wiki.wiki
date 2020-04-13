@@ -1,5 +1,24 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+> v1.7.0
+- Fixed export to markdown for the new visualisation functions: display.json, display.plot and display.markdown.
+- Added an extra new line when exporting HTML output so that it is separated from subsequent markdown code.
+- Added visualization of geometric points on a map.
+- Also added support for visualizing geojson.
+- Added an example notebook that demonstrates geo visualization.
+- Code folding now resizes the height of code cells.
+- Added a new example for computing stock price volatility.
+- Fixed an error in notebooks exported to the web.
+- Added blank lines after code cells and outputs in markdown exports to make table formatting work correctly.
+- Fixed indenting for single JavaScript file and Node.js exports.
+- Fixed bug that was stripping stack traces from error message that are normally displayed in the notebook.
+- Fixed FATAL ERROR detection for Node.js v12.
+- Now flushing changes when adding new cells. Previously code updates were being list if creating a new cell just after typing some text.
+- Fixed an issue with the progress indicator for NPM installs.
+- Fix to ensure that the first cell in a new notebook is automatically focused.
+- Fixed intellisense for TypeScript and JavaScript for npm modules that have TypeScript typedefs included.
+- Reduced the waiting period before npm modules are automatically installed from 5s to 1s. 
+
 > v1.6.3
 - Fixed issues with checking for the existence of npm modules. This was causing the knex module to fail to install (and probably many other npm modules as well).
 
