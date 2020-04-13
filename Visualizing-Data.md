@@ -1,5 +1,7 @@
 This markdown was exported from [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+[Click here to see the HTML version of this notebook](https://data-forge-notebook.github.io/visualization-examples/).
+
 # Examples of visualization
 
 There's many ways to visualize your data in Data-Forge Notebook, lets look at a few here.
