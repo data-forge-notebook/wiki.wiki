@@ -1,35 +1,37 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
 > v1.8.0
-- Major UI overahaul. Let me know what you think!
+- Major UI overhaul. Let me know what you think!
     - Now pulsing the border of a selected cell to indicate the cell which was selected.
     - Added a new indicator of cell selection state, a bluish bar appears on the left of the selected cell.
     - Cells output are now resizable by dragging!
     - Text in all cell outputs can now be selected and copied.
     - Restructured toolbars and cell buttons to have less popups.
     - Performance improvements for drag and drop rearrangement of cells.
+    - The drag and drop 'handle' for cells is now the blue bar on the left.
     - Now correctly preserving the height of markdown cells when switching between preview and edit modes.
     - Doubled the delay of tooltips to make sure they aren't getting in the way unless absolutely needed.
-    - Fixed an issue where the geo output was rendering over the top of the command pallete.
+    - Fixed an issue where the geo output was rendering over the top of the command palette.
     - Added buttons for output tools
         - Capture and export screenshot for charts and geo outputs.
         - Export data for other output types. 
     - Implemented find and replace dialogs to search and replace text across a notebook.
 - Various updates to the notebook file format (it's now at version 2). If you have any problems loading an old notebook please let me know!
-- Now loading Monaco Editor in parallel to the welcome screen, makes startup a little bit faster.
+- Now loading Monaco Editor in parallel to the welcome screen, making startup a little bit faster.
 - Removed support for C3 charts. To simplify the structure of the UI to make it easier to upgrade.
 - Removed the __index__ column from dataframe table preview.
 - Data-Forge series are now displayed as JavaScript arrays.
 - Updates to the evaluation engine
     - Increased the memory limits in the evaluation engine from Node.js default of around 1.6 GB up to a massive 10 GB. This will really help if you are trying to load large data files.
     - Clearing outputs from the notebooks now also clears errors.
-    - Can now evaluate a single cell individually.
-        - Variables are even preserved from the previous evaluation of the notebook and can be reused when evaluating a single cell (this works for JavaScript notebooks only, it may work for TypeScript notebooks in a future release).
-    - The last expression in a cell is now automatically displayed.
+    - Can now evaluate each cellsindividually.
+        - Variables are preserved from the previous evaluation of the notebook and can be reused when evaluating a single cell (this works for JavaScript notebooks only, it may work for TypeScript notebooks in a future release).
     - Fixed an issue where circular objects could not be displayed as outputs. Circular references are now removed before display.
-- New features for the `display.geo` function: icon, size and tooltip can now be set for markers on the map. See the updates maps example to see how it works.
+- New features for the `display.geo` function: 
+    - Icon, size and tooltip can now be set for markers on the map. 
+    - See the updated maps example to see how it works.
+    - Enabled mouse wheel zooming in the geo output.
 - When opening or saving a notebook the current working directory of the application is now set to the directory where the notebook is saved. 
-- Enabled mouse wheel zooming in the geo output.
 - New examples:
     - Stop frequency notebook, a good example of geographic output.
     - Parsing JavaScript notebook, shows how to parse JS code to an AST with Babel libraries.
