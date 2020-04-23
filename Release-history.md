@@ -34,7 +34,7 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
     - Enabled mouse wheel zooming in the geo output.
 - When opening or saving a notebook the current working directory of the application is now set to the directory where the notebook is saved. 
 - New examples:
-    - Stop frequency notebook, a good example of geographic output.
+    - Sydney tram frequency notebook, a good example of geographic output.
     - Parsing JavaScript notebook, shows how to parse JS code to an AST with Babel libraries.
 - Help
     - Updated link to Node.js docs to v12.
