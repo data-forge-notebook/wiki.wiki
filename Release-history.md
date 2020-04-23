@@ -16,6 +16,7 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
         - Capture and export screenshot for charts and geo outputs.
         - Export data for other output types. 
     - Implemented find and replace dialogs to search and replace text across a notebook.
+    - Cells can be switched between global (the default) and local mode. Global mode is the normal way cell evaluation works in Data-Forge Notebook. Local mode wraps the cell's code in a function (like the JavaScript module pattern) so that it's variables are private and not accessible to other code cells.
 - Various updates to the notebook file format (it's now at version 2). If you have any problems loading an old notebook please let me know!
 - Now loading Monaco Editor in parallel to the welcome screen, making startup a little bit faster.
 - Removed support for C3 charts. To simplify the structure of the UI to make it easier to upgrade.
