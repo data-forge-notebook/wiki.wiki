@@ -3,7 +3,6 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
 > v1.8.1
 - Fixed the broken zoom out button in the toolbar.
 - Fixed an issue with the command palette that it wasn't being dismissed when the background was clicked.
-- Included the Sydney tram network example notebook that was missing in the previous build.
 - Fixed an issue with resizing HTML outputs. The iframe in the output wasn't being sized to full height of the cell output.
 - Updated example notebook "Sydney light rail map" from Rory Dungan.
 
