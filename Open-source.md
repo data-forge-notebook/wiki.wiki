@@ -1,3 +1,0 @@
-This page coming soon...
-
-[Get Data-Forge Notebook](http://www.data-forge-notebook.com)

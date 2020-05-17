@@ -11,6 +11,5 @@ Please feel free to add new pages or improve existing pages!
 * [Asynchronous coding](asynchronous-coding)
 * [Command line parameters](command-line-parameters)
 * [Supporters](supporters)
-* [Open source](open-source)
 
 [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
