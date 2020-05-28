@@ -12,7 +12,7 @@ To understand more about what's included and how it works please see the [Overvi
 
 ## Getting access to DFN
 
-If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) and register your interest.
+If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) to get your copy.
 
 ## Installation
 
