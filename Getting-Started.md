@@ -34,6 +34,8 @@ After downloading the dmg file double-click to open the installer window. Then d
 
 After downloading the archive file unpack it to an appropriate folder on your system. You can then browse into this folder and double-click to start the application.
 
+Click here for more detailed [installation and setup instructions](installation-instructions).
+
 ## Activate DFN
 
 After installing and then running DFN, the first time around you must enter your licence key. Please copy and paste the licence key that was emailed to you. DFN will take a moment to validate your licence and activate itself.
