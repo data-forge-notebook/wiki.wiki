@@ -11,7 +11,7 @@ Next you must enter the licence number that was emailed to you. Enter the licenc
 
 If you can't find your licence please email support@data-forge-notebook.com.
 
-Now choose to enable or disable collection of performance statistics. This helps us understand how Data-Forge Notebook is performing for you so that we can better target optimization work and performance enhancements.
+Now choose to enable or disable collection of performance statistics. This helps us understand how Data-Forge Notebook is performing so we can better target optimization work and performance enhancements.
 
 Click "Continue" to move on.
 
