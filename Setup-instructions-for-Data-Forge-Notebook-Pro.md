@@ -17,7 +17,7 @@ Click "Continue" to move on.
 
 ![Performance statistics](images/setup-instructions-free/performance-statistics.png)
 
-That's all the setup for Data-Forge Notebook Free. 
+That's all the setup for Data-Forge Notebook Pro. 
 
 You should now see the welcome screen:
 
