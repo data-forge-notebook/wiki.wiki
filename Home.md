@@ -3,7 +3,7 @@ Welcome to the [Data-Forge Notebook](http://www.data-forge-notebook.com) Wiki
 Please feel free to add new pages or improve existing pages!
 
 * [Overview](overview)
-* [Installation](installation)
+* [Installation instructions](installation-instructions)
 * [Getting started](getting-started)
 * [How is Data-Forge Notebook different to Juptyr Notebook + IJavaScript?](differences-to-ijavascript)
 * [About](about)
