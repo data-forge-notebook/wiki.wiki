@@ -5,7 +5,7 @@ First is the user agreement. Make sure you read the latest agreement presented i
 
 ![User agreement](images/setup-instructions-free/agreement.png)
 
-Now choose to enable or disable collection of performance statistics. This helps us understand how Data-Forge Notebook is performing for you so that we can better target optimization work and performance enhancements.
+Now choose to enable or disable collection of performance statistics. This helps us understand how Data-Forge Notebook is performing so we can better target optimization work and performance enhancements.
 
 Click "Continue" to move on.
 
