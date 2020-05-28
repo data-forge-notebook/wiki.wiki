@@ -14,17 +14,17 @@ Now drag the Data-Forge Notebook icon to your *Applications* folder.
 
 You'll see a progress bar displayed while it installs. If you are installing over a previous copy of Data-Forge Notebook click "Replace" at this point to install the new version over the top of the old version.
 
-After installation has finished open your Applications folder in Finder and double click the Data-Forge Notebok icon to start the application.
+After installation has finished, open your Applications folder in Finder and double click the Data-Forge Notebook icon to start the application.
 
-The first time you run Data-Forge Notebook it might not come. Up this is because I am not yet a certified Apple developer (it costs a lot of money).
+The first time you run Data-Forge Notebook it might not be allowed to open. This is because I am not yet a certified Apple developer (it costs a lot of money).
 
-To allow you Data-Forge Notebook to run on you Mac please click the Apple icon in the top left corner of your screen then open *System Preferences*. Now double click on *Security & Privacy*.
+To allow Data-Forge Notebook to run on you Mac please click the Apple icon in the top left corner of your screen then open *System Preferences*. Now double click on *Security & Privacy*.
 
-Now in this screen:
+Now:
 
-    1. Unlock the page so it can be edited.
-    2. Check that it is Data-Forge Notebook that was blocked (if there's another app listed here you might not want to allow it).
-    3. Click *Open Anyway* to allow Data-Forge Notebook to run.
+1. Unlock the page so it can be edited.
+2. Check that it is Data-Forge Notebook that was blocked (if there's another app listed here you might not want to allow it).
+3. Click *Open Anyway* to allow Data-Forge Notebook to run.
 
 You only have to go through these steps the first time you run Data-Forge Notebook. From now on you can open it as normal from your Applications folder in Finder.
 
