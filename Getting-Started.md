@@ -12,7 +12,7 @@ To understand more about what's included and how it works please see the [Overvi
 
 ## Getting access to DFN
 
-If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) and register your interest.
+If you don't yet have access to Data-Forge Notebook please visit [the landing page](http://www.data-forge-notebook.com/) to get your copy.
 
 ## Installation
 
@@ -33,6 +33,8 @@ After downloading the dmg file double-click to open the installer window. Then d
 ### Linux
 
 After downloading the archive file unpack it to an appropriate folder on your system. You can then browse into this folder and double-click to start the application.
+
+Click here for more detailed [installation and setup instructions](installation-instructions).
 
 ## Activate DFN
 
