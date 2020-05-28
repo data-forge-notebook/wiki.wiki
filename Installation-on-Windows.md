@@ -14,7 +14,7 @@ Double click the installer to start the install process. While installing it loo
 
 ![Installation process](images/installation-windows/installation-process.png)
 
-When installation has completed.
+When installation has completed Data-Forge Notebook will automatically start up.
 
 If this is your first time installing Data-Forge Notebook you'll now arrive at the  [setup screen](setup-instructions).
 
