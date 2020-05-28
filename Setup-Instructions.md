@@ -1,0 +1,7 @@
+Setup a little varies depending on whether you have installed the Free or Pro edition of Data-Forge Notebook.
+
+Choose your flavour:
+- [Setup instructions for Data-Forge Notebook Free](setup-instructions-free)
+- [Setup instructions for Data-Forge Notebook Pro](setup-instructions-pro)
+
+
