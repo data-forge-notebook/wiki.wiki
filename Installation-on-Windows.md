@@ -10,7 +10,18 @@ After downloading the Data-Forge Notebook installer it should appear in your dow
 
 That screenshot shows version 1.9.0, the version that you download will probably be a later version by the time you are reading this.
 
-Double click the installer to start the install process. While installing it looks like this:
+Double click the installer to start the install process. 
+
+While installing you might see a window like this:
+
+![Protect your PC](images/installation-windows/windows-protected-your-pc.png)
+
+If so, please click *More info*.  And then click *Run anyway*:
+
+![Protect your PC 2](images/installation-windows/windows-protected-your-pc-2.png)
+
+
+While installing it looks like this:
 
 ![Installation process](images/installation-windows/installation-process.png)
 
