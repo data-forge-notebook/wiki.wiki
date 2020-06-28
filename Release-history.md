@@ -1,5 +1,41 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+KNOWN ISSUES:
+- The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
+- Visualising large data sets can make the notebook editor run out of memory and crash.
+
+v1.9.3
+- Improved progress reporting while the application is busy.
+- Revised shutdown logic to fix issues quitting.
+- Fixed a shutdown crash on MacOS when quitting from the Dock.
+- Performance improvements to show the editor window just a little bit quicker.
+- Throttled window resize events for better performance when resizing the editor window.
+- Switched over to the production version of React!! (for better performance).
+- Fixed the positions of various popup menus (including the "New notebook" popup menu in the toolbar) to be at the "bottom" so that the never appear in the wrong place only to be obscured.
+- Fixed an issue that was causing all windows to be closed on Windows and Linux when the close button is clicked for only one window. Now only that window is closed.
+
+v1.9.2
+- Officials release of Data-Forge Notebook Free - a free version of the application.
+
+v1.9.1
+- Test release of Data-Forge Notebook Free.
+
+v1.9.0
+- Beta release of Data-Forge Notebook Free.
+- New build scripts using Task-Mule for a consolidated cross-platform build and to make it easier to create new builds.
+- Implemented automatic update.
+- Updated Electron to version 8.2.5.
+- Separate intro and example notebooks so it takes less time to install dependencies for the intro notebooks.
+- Various other improvements for new user onboarding.
+- Fixed issues with capturing local variables for reuse in later evaluations.
+- Removed notebook dependencies on Babel and TypeScript because these are built into the application. This makes it quicker to start create/open a new notebook.
+- Removed tsconfig.json and .babelrc configuration files. This makes it faster to evaluate notebooks.
+- Removed cached new project templates, with the default dependencies and config file removed this is unnecessary machinery that can't possibly improve performance.
+- Improvements to intellisense so that declarations in other cells show up.
+- Added better error handling for windows that reports errors back to the main log (ensuring that errors are not lost).
+- Various fixes to make sure that the DFN can operate with no internet connection (internet is only created to activate the first time).
+- Startup performance improvements making it quicker to start the first editor window.
+
 > v1.8.1
 - Fixed the broken zoom out button in the toolbar.
 - Fixed an issue with the command palette that it wasn't being dismissed when the background was clicked.
