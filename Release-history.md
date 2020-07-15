@@ -4,6 +4,9 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.9.4
+- Bug fix that effects TypeScript notebooks only. I had made an optimization earlier where the TypeScript dependency was removed from the notebook's package.json file. This broke TypeScript notebooks in the production build of Data-Forge Notebook (but not in the dev build, which is why it slipped through). I've reverted part of that optimisation to fix the problem. Now TypeScript is insalled for each TypeScript notebook and the local dependency is loaded for compilation. Unfortuantely this makes creating and evaluating TypeScript notebooks a bit slower but at least working functionality is restored. I may try and optimise this again in the future.
+
 v1.9.3
 - Improved progress reporting while the application is busy.
 - Revised shutdown logic to fix issues quitting.
