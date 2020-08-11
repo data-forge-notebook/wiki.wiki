@@ -4,6 +4,10 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.9.5
+- Removed automated scrolling as much a possible to stop it happening when it's not really needed (which is really annoying).
+- Added a new example that shows how to publish a tweet using JavaScript and the Twitter API.
+
 v1.9.4
 - Bug fix that effects TypeScript notebooks only. I had made an optimization earlier where the TypeScript dependency was removed from the notebook's package.json file. This broke TypeScript notebooks in the production build of Data-Forge Notebook (but not in the dev build, which is why it slipped through). I've reverted part of that optimisation to fix the problem. Now TypeScript is installed for each TypeScript notebook and the local dependency is loaded for compilation. Unfortunately this makes creating and evaluating TypeScript notebooks a bit slower but at least working functionality is restored. I may try and optimise this again in the future.
 
