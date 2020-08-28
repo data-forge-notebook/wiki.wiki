@@ -4,6 +4,11 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.9.6
+- Added a new example for performance testing a REST API over time.
+- Fixed an issue with utf8 characters not being displayed correctly through `display.html`.
+- Fixed a problem where selecting a code cell automatically scrolls to the start of the code cell. This was more of a problem in big code cells (cells that scroll off screen). I had to make a fix to Monaco Editor for this so I've integrated the latest version of the Monaco Editor code.
+
 v1.9.5
 - Removed automated scrolling as much a possible to stop it happening when it's not really needed (which is really annoying).
 - Added a new example that shows how to publish a tweet using JavaScript and the Twitter API.
