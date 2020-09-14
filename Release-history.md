@@ -4,9 +4,20 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.9.7
+- Generally disabled CSS "smooth scrolling". 
+    - This removes the animated "scroll to top" when a new notebook is created or when a notebook is opened. It now jumps instantly to the top. 
+    - It might fix other scrolling issues related to Monaco Editor.
+    - The scrolling for "focus bottom cell" and "focus top cell" works correctly now.
+- Drag and drop cell rearrangement was broken for new notebooks created after the first notebook in a window was opened or created. This is fixed now so that drag and drop works for cell in every notebook.
+- Added a new menu item (under the file menu) and toolbar button to reload the current notebook.
+- The prompt for automatic update now has a link to release notes so you can see what's changed.
+- HTML that is rendered via `display.html` is now correctly encoded so that symbols and special characters (like #) are rendered correctly.
+- Added a new example notebook that shows how to use Cron to invoke scheduled jobs (cron-example.notebook).
+
 v1.9.6
 - Added a new example for performance testing a REST API over time.
-- Fixed an issue with utf8 characters not being displayed correctly through `display.html`.
++- Fixed an issue with utf8 characters not being displayed correctly through `display.html`.
 - Fixed a problem where selecting a code cell automatically scrolls to the start of the code cell. This was more of a problem in big code cells (cells that scroll off screen). I had to make a fix to Monaco Editor for this so I've integrated the latest version of the Monaco Editor code.
 
 v1.9.5
