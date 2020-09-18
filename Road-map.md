@@ -20,6 +20,7 @@ First let's look at what's currently available in the version 1 release:
 |Numerous example notebooks to help you get started|
 |Code in JavaScript or TypeScript|
 |Headless mode and scripting for automation|
+|Automatic updating|
 
 ## Where does Data-Forge Notebook go next? 
 
@@ -40,7 +41,6 @@ Features in this next list are planned and probably coming during the version 1 
 |Inline search for npm modules|
 |Text search within a notebook|
 |Cell editing operations: split, merge, duplicate.|
-|Automatic updating|
 |Crash reporting|
 |Allow local (uncompiled) TypeScript modules to be imported into a notebook|
 
