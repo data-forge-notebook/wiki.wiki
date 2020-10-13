@@ -4,6 +4,23 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.9.8
+- Updated to latest Node.js LTS v12.18.3.
+  - This update is to make sure that Tensorflow.js can be used with DFN.
+- Added new Grademark example notebooks to demonstrate short selling and new optimization algorithms.
+- Updated existing Gradmark examples to the latest version of Grademark.
+- Add new example notebooks showing how to use the Twitter HTTP API.
+- Disabled animations for display.plot charts. This was causing performance problems in notebooks with many charts are a large amount of data rendered in a chart.
+- Throttled rendering of output. Otherwise a large amount of console logging overwhelms the notebook editor.
+- Now throttling outputs in the evaluation engine so they are buffered up before being sent to the editor for display in the notebook. Before this change large amounts of console logging could overwhelm the editor and cause it to hang.
+- Moved cell up, down and delete buttons to the top right of each cell to make them easier to find.
+- Separated the cell delete button so it's not clicked by accident, highlighted it red to indicate danger.
+- Fixed rendering anomalies (making the delete button overlap with the cell) that were occurring when resizing the notebook editor window to a smaller width.
+- Increased the z-index of the find dialog so it's not obscured by the toolbar.
+- Find/replace dialog "find" input now has existing text selected whenever it is opened.
+- Fixed startup of evaluation engine when double-clicking a notebook in Explorer/Finder to start DFN and open the notebook.
+- Fixed the hotkey for "evaluate only this cell". It's bound properly to Ctrl/Cmd+Shift+R now.
+
 v1.9.7
 - Generally disabled CSS "smooth scrolling". 
     - This removes the animated "scroll to top" when a new notebook is created or when a notebook is opened. It now jumps instantly to the top. 
