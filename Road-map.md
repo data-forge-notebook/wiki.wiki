@@ -21,6 +21,12 @@ First let's look at what's currently available in the version 1 release:
 |Code in JavaScript or TypeScript|
 |Headless mode and scripting for automation|
 |Automatic updating|
+|Management of Node.js versions|
+|BYO Node.js version|
+|Management of npm modules|
+|Search for npm modules|
+|Text search within a notebook|
+|Cell editing operations: split, merge, duplicate.|
 
 ## Where does Data-Forge Notebook go next? 
 
@@ -35,19 +41,14 @@ Features in this next list are planned and probably coming during the version 1 
 |Digital signing for MacOS|
 |Be able to download the build from a self-service user portal|
 |Automatic build system for nightly builds|
-|Management of Node.js versions|
-|BYO Node.js version|
-|Management of npm modules|
-|Inline search for npm modules|
-|Text search within a notebook|
-|Cell editing operations: split, merge, duplicate.|
 |Crash reporting|
-|Allow local (uncompiled) TypeScript modules to be imported into a notebook|
 
 This next list are features that I'd like to add but are more likely to be added in version 2 (if these features are super important for you please let me know):
 
 |Features possibly for version 2|
 |---|
+|Allow local (uncompiled) TypeScript modules to be imported into a notebook|
+|Inline search for npm modules while typing require/import statements|
 |Proper support for multiple documents|
 |Be able to collapse/hide cells and output|
 |Allow user integration of JavaScript visualization libraries, such as d3|
