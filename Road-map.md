@@ -12,7 +12,7 @@ First let's look at what's currently available in the version 1 release:
 |Supports various data formats and databases|
 |Visualize JavaScript data structures, JSON data, HTML and tabular data|
 |Simple API for reading and writing data files|
-|Simple API for plot charts from your data|
+|Simple API for ploting charts from your data|
 |Simple API to visualize geographic coordinates and GeoJSON|
 |Export to various formats:<br>- Web or markdown - host notebooks on a server or include them in your blog<br>- JavaScript/Node.js - deploy to your<br>production environment<br>- PNG or PDF files - great for printing student handouts|
 |Save images of individual charts - great for including charts in your blog|
