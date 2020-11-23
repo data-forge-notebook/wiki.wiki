@@ -4,6 +4,31 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.0
+- Cells are now lazily rendered when the first time they become visible in the viewport.
+- Fixed an issue with the `display.geo` function that was causing notebook editor to be set to a blank screen when marker containing coordinates `[null, null]` or `[undefined, undefined]` was passed in. This is still a bad input, but DFN handles it properly now. I've added an "error boundary" around each cell output now so that it the output throws an error it will be handled without taking down the notebook editor.
+- Replaced the insert cell icons next to each cell with the same icons used in the toolbar/menu, after feedback that it was confusing having two sets of icons.
+- Updated to latest Monaco Editor from Visual Studio Code.
+- Changed the styling of web exports for notebooks to better match the styling in the notebook editor.
+- Fixed blank image when capturing a notebook or output to a PNG on MacOS.
+- Restructured the way loading TypeScript typedef files works for better performance and to make sure it works for all libraries that have "types" or "typings" in the package file.
+- Implemented notebook settings with:
+  - Runtime manager: Use it to download and use different versions of Node.js
+  - Package manager: Use to manage the packages installed for a notebook.
+- Fixed the position of the toolbar so it's properly aligned above the notebook editor.
+- Big restructure in the code to better organized the various parts of the application (e.g. main process, notebook editor, global worker process, notebook worker processes and evaluation engine processes, yes DFN is an application composed of many processes).
+- New example notebook
+  - pattern-matching-with-z.notebook: Shows how to use the z library to do pattern matching in JavaScript.
+- Fixes to element focus and scrolling to make it more reliable.
+- Added the "lazy" component which means that cells aren't rendered until they are scrolled on screen. Hoping this makes for better performance for larger notebooks.
+- Added toolbar buttons for navigating backward and forward through cells in the notebook.
+- Can now split, merge and duplicate cells.
+- Fixed issues with cell run buttons not changing to "stop" buttons while the sheet is being evaluated.
+- Fixed syntax errors so they are attached to the code cell where the error occurred (instead of just attaching the error the first cell).
+- Stale errors and outputs are actually removed from the notebook when there's a syntax error.
+- Now preventing being able to open, create, save (etc) a notebook while in the middle of working to open or create a notebook.
+- The code for the evaluation engine is now unpacked from the application package (the ASAR file) on startup so that it can be updated by the automatic updater (which downloads a new ASAR package).
+
 v1.9.8
 - Updated to latest Node.js LTS v12.18.3.
   - This update is to make sure that Tensorflow.js can be used with DFN.
