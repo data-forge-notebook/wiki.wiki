@@ -4,6 +4,9 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.1 (Linux only patch)
+- Now unpacking the eval engine to the app's data path to avoid issue on Linux unpacking to readonly file system.
+
 v1.10.0
 - Cells are now lazily rendered when the first time they become visible in the viewport.
 - Fixed an issue with the `display.geo` function that was causing notebook editor to be set to a blank screen when marker containing coordinates `[null, null]` or `[undefined, undefined]` was passed in. This is still a bad input, but DFN handles it properly now. I've added an "error boundary" around each cell output now so that it the output throws an error it will be handled without taking down the notebook editor.
