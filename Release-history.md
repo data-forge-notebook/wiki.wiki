@@ -20,11 +20,10 @@ v1.10.0
 - New example notebook
   - pattern-matching-with-z.notebook: Shows how to use the z library to do pattern matching in JavaScript.
 - Fixes to element focus and scrolling to make it more reliable.
-- Added the "lazy" component which means that cells aren't rendered until they are scrolled on screen. Hoping this makes for better performance for larger notebooks.
 - Added toolbar buttons for navigating backward and forward through cells in the notebook.
 - Can now split, merge and duplicate cells.
 - Fixed issues with cell run buttons not changing to "stop" buttons while the sheet is being evaluated.
-- Fixed syntax errors so they are attached to the code cell where the error occurred (instead of just attaching the error the first cell).
+- Fixed syntax errors so they are attached to the code cell where the error occurred (instead of just attaching the error to the first cell).
 - Stale errors and outputs are actually removed from the notebook when there's a syntax error.
 - Now preventing being able to open, create, save (etc) a notebook while in the middle of working to open or create a notebook.
 - The code for the evaluation engine is now unpacked from the application package (the ASAR file) on startup so that it can be updated by the automatic updater (which downloads a new ASAR package).
