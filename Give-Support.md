@@ -1,4 +1,11 @@
-# How can I help support Data-Forge Notebook?
+
+# Data-Forge Notebook needs your help!
+
+To take DFN to the next level I need to grow my audience.
+
+To see notebook-style exploratory coding come to fruition 
+
+## How can I help support Data-Forge Notebook?
 
 - Sign up and download the free version! 
   - Seriously! [Get it here](https://www.data-forge-notebook.com/)
