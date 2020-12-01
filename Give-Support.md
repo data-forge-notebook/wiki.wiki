@@ -2,6 +2,8 @@
 
 - Sign up and download the free version! 
   - Seriously! [Get it here](https://www.data-forge-notebook.com/)
+- Follow the developer on Twitter - https://twitter.com/ashleydavis75  
+  - Then like and retweet the tweets about DFN.
 - Tell your friends and colleagues about it! 
   - Give them the link - [https://www.data-forge-notebook.com/](https://www.data-forge-notebook.com/)
 - Tell people on social media. 
