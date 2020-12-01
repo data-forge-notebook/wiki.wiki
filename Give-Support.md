@@ -1,9 +1,8 @@
-
 ## Data-Forge Notebook needs your help!
 
-To take DFN to the next level I need to grow my audience.
+I have big plans for Data-Forge Notebook in the new year!  But to take DFN to the next level I need to grow my audience.
 
-Help notebook-style exploratory coding come to fruition for JavaScript and TypeScript!
+You can help notebook-style exploratory coding come to fruition for JavaScript and TypeScript!
 
 Here's what you can do...
 
