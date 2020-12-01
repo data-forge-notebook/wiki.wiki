@@ -3,7 +3,9 @@
 
 To take DFN to the next level I need to grow my audience.
 
-To help notebook-style exploratory coding come to fruition for JavaScript and TypeScript here are some ways you can help...
+Help notebook-style exploratory coding come to fruition for JavaScript and TypeScript!
+
+Here's what you can do...
 
 ## How can I help support Data-Forge Notebook?
 
