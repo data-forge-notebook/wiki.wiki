@@ -3,6 +3,7 @@ Welcome to the [Data-Forge Notebook](http://www.data-forge-notebook.com) Wiki
 Please feel free to add new pages or improve existing pages!
 
 * [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
+* [Support Data-Forge Notebook!](support)
 * [Overview](overview)
 * [Installation instructions](installation-instructions)
 * [Getting started](getting-started)
