@@ -6,7 +6,7 @@
   - Give them the link - [https://www.data-forge-notebook.com/](https://www.data-forge-notebook.com/)
 - Tell people on social media. 
   - Tweet about it! 
-  - Post about it on Facebook and LinkedIn. 
+  - Post about it on Facebook and LinkedIn!
   - Share the link - [https://www.data-forge-notebook.com/](https://www.data-forge-notebook.com/)
 - Share the product video 
   - [https://www.youtube.com/watch?v=HO1J1G_A3d8](https://www.youtube.com/watch?v=HO1J1G_A3d8)
