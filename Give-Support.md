@@ -1,8 +1,7 @@
 # How can I help support Data-Forge Notebook?
 
 - Sign up and download the free version! 
-  - Seriously! 
-  - [Get it here](https://www.data-forge-notebook.com/)
+  - Seriously! [Get it here](https://www.data-forge-notebook.com/)
 - Tell your friends and colleagues about it! 
   - Give them the link - [https://www.data-forge-notebook.com/](https://www.data-forge-notebook.com/)
 - Tell people on social media. 
