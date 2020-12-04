@@ -4,6 +4,16 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.2
+- Corrected an issue in the auto update system. The publish manifest (that determines the new version to download) is now separate per operating system which means I can now update separately depending on the OS (Mac, Linux and Windows). This would have been useful for the previous release which was a patch fix for Linux only.
+- Added a button to reset to the default zoom.
+- Now saving the current zoom level in settings.
+- Reverted the change from 1.10.0 that strips errors and outputs when a syntax error occurs, this actually causes all errors and output to be stripped when only running a single cell, which wasn't the intention.
+- Performance improvement for code evaluation: No longer tracking callstacks for async operations (useful for debugging, but not relevant in production).
+- Fixed error "maximum callstack exceeded" in the evaluation engine. This error was triggered by having deep nested asynchronous code (which is easier than you might think). It was caused by a function in DFN's async operation tracker that was recursing through the tree of async operations to find the ID of the code cell that is ultimately responsible for the async operation. I've added more caching to this code so that it will be rare to go more than one level deep in this recursive function call.
+- Fixed z-index of tooltips so they are above the toolbar.
+- Added a success notification toast when a new version of Node.js has been successfully downloaded and unpacked.
+
 v1.10.1 (Linux only patch)
 - Now unpacking the eval engine to the app's data path to avoid issue on Linux unpacking to readonly file system.
 
