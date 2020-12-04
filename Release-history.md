@@ -5,7 +5,7 @@ KNOWN ISSUES:
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
 v1.10.2
-- Corrected an issue in the auto update system. The publish manifest (that determines the new version to download) is now separate per operating system which means I can now update separately depending on the OS (Mac, Linux and Windows). This would have been useful for the previous release which was a patch fix for Linux only.
+- Corrected an issue in the auto update system. The published manifest (that determines the new version to download) is now separate per operating system which means I can now update separately depending on the OS (Mac, Linux and Windows). This would have been useful for the previous release which was a patch fix for Linux only.
 - Added a button to reset to the default zoom.
 - Now saving the current zoom level in settings.
 - Reverted the change from 1.10.0 that strips errors and outputs when a syntax error occurs, this actually causes all errors and output to be stripped when only running a single cell, which wasn't the intention.
