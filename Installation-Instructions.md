@@ -5,3 +5,4 @@ Installation of Data-Forge Notebook is straight forward for PC and Linux. It's o
 - [Installation - MacOS](installation-on-macos)
 - [Installation - Chrome OS](Installation-on-chrome-os)
 
+[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
