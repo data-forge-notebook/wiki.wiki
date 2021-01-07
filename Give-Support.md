@@ -9,7 +9,7 @@ Welcome to 2021!  It's been a difficult year for everyone, but 2021 will be bet
 - Pluggable visualizations that can be developed by users
 - Pluggable data sources and outputs that can be developed by users
 - Browser-based notebooks (in addition to Node.js notebooks)
-- Online version of Data-Forge Notebook (able to run notebooks in the cloud, massive stretch goal).
+- Online version of Data-Forge Notebook (able to run notebooks in the cloud, _massive_ stretch goal).
 
 Like I said, just a taste, because I actually have a huge list of features that I'd love to implement (thanks to all you who have asked for features).
 
