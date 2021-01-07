@@ -16,3 +16,5 @@ Please feel free to add new pages or improve existing pages!
 * [Supporters](supporters)
 
 [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
+
+[You can support Data-Forge Notebook!](give-support)
