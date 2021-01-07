@@ -13,7 +13,7 @@ Welcome to 2021! 
 - Browser-based notebooks (in addition to Node.js notebooks)
 - Online version of Data-Forge Notebook (able to run notebooks in the cloud, _massive_ stretch goal).
 
-Like I said, just a taste, because I actually have a huge list of features that I'd love to implement (thanks to all you who have asked for features).
+Like I said, just a taste, because I actually have a huge list of features that I'd love to implement (thanks to those who asked for features).
 
 **Unfortunately**, I struggle to find the time to work on DFN. It isn't a fulltime job for me yet and I still have to pay my bills.
 
