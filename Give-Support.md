@@ -1,6 +1,6 @@
 ## Data-Forge Notebook needs your help!
 
-Welcome to 2021!  It's been a difficult year for everyone, but 2021 will be better and I'm really looking forward to it.
+Welcome to 2021!  It's been a difficult year for everyone, but 2021 will be better!
 
 **I have big plans** for Data-Forge Notebook this year... here's a taste:
 - Dark mode
