@@ -4,6 +4,20 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.3
+- Fixed an issue in the evaluation engine with a missing file that was causing some errors in notebooks not to be reported. I believe this issue was introduced in 1.10.0 after a big file system restructure.
+- Can now add annotations to charts via the `display.plot` function. Check out charts.notebook for an example.
+- Updated example notebooks charts.notebook and alpha-vantage-example.notebook to show examples of rendering candlestick charts.
+- Updated to ApexCharts version 3.23.1
+- Added stubs for all display functions to exported Node.js code.
+- `display.table` now maps to `console.table` in exported Node.js code.
+- Add link in the Help menu to docs for the Plot library.
+- Replaced spaces in names of exported directories (e.g. "export node.js project") with hypens to work around an issue when opening the folder in Visual Studio Code on Linux.
+- Replaced the `request` library with `axios` in multiple example notebooks.
+- You can now add your version of Node.js to Data-Forge Notebook by copying it into a subdirectory of `<user-directory>/Data-Forge Notebok/nodejs`. For example you might wan to build your own Node.js from source code and put it under `<user-directory>/Data-Forge Notebok/nodejs/Latest`, now you can select as the runtime to use for your notebooks.
+- Using Axios was causing a notebok to hang due to undestroyed async resources (specifically TLSWRAP). I'm not sure how or why this particular resources isn't being cleaned up. It's got something to do with sockets. At first I though it might be the socket being cached for reuse, but that appears not to be the case. It could be a genuine memory leak in Axios or Node.js that's keeping this resourse alive. For now I'm simply ignoring this resource type int he async tracker, not ideal but I've spent many hours debugging (built Node.js from source code even) and haven't nailed the problem or hit on a better workaround.
+- Added a hotkey overlay that is toggle by Ctrl+/ or Ctrl+?.
+
 v1.10.2
 - Corrected an issue in the auto update system. The published manifest (that determines the new version to download) is now separate per operating system which means I can now update separately depending on the OS (Mac, Linux and Windows). This would have been useful for the previous release which was a patch fix for Linux only.
 - Added a button to reset to the default zoom.
