@@ -16,7 +16,7 @@ v1.10.3
 - Replaced the `request` library with `axios` in multiple example notebooks.
 - You can now add your version of Node.js to Data-Forge Notebook by copying it into a subdirectory of `<user-directory>/Data-Forge Notebok/nodejs`. For example you might wan to build your own Node.js from source code and put it under `<user-directory>/Data-Forge Notebok/nodejs/Latest`, now you can select as the runtime to use for your notebooks.
 - Using Axios was causing a notebok to hang due to undestroyed async resources (specifically TLSWRAP). I'm not sure how or why this particular resources isn't being cleaned up. It's got something to do with sockets. At first I though it might be the socket being cached for reuse, but that appears not to be the case. It could be a genuine memory leak in Axios or Node.js that's keeping this resourse alive. For now I'm simply ignoring this resource type int he async tracker, not ideal but I've spent many hours debugging (built Node.js from source code even) and haven't nailed the problem or hit on a better workaround.
-- Added a hotkey overlay that is toggle by Ctrl+/ or Ctrl+?.
+- Added a hotkey overlay that is toggle by Ctrl+Shift+/.
 
 v1.10.2
 - Corrected an issue in the auto update system. The published manifest (that determines the new version to download) is now separate per operating system which means I can now update separately depending on the OS (Mac, Linux and Windows). This would have been useful for the previous release which was a patch fix for Linux only.
