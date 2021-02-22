@@ -4,6 +4,13 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.4
+- Console output and strings passed to `display` are now automatically rendered as preformatted text (like the function `display.text`). It seems natural that DFN should work this way and I've made the change over since a user highlighted it.
+- Mixed type charts are now supported. You can configure chart type per data series, see `charts.notebook` for an example.
+- Added a recent file picker, it is invoked using Cmd/Ctrl+P and the command palette is now invoked using Cmd/Ctrl+Shift+P.
+- Added an example browser that is invoked with Cmd/Ctrl+E.
+- Updated Data-Forge Plot to the new version that is just a wrapper for the Plot library. This allowed me to clean up some deprecated and now redundant code in DFN.
+
 v1.10.3
 - Fixed an issue in the evaluation engine with a missing file that was causing some errors in notebooks not to be reported. I believe this issue was introduced in 1.10.0 after a big file system restructure.
 - Can now add annotations to charts via the `display.plot` function. Check out charts.notebook for an example.
