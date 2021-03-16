@@ -4,6 +4,10 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.5
+- Fixed the close button in the keyboard shortcuts overlay.
+- Fixed the hotkey for the hotkeys overlay from within monaco editor (you can type a forward slash in the editor again now without it opening the hotkeys overlay).
+
 v1.10.4
 - Console output and strings passed to `display` are now automatically rendered as preformatted text (like the function `display.text`). It seems natural that DFN should work this way and I've made the change over since a user highlighted it.
 - Mixed type charts are now supported. You can configure chart type per data series, see `charts.notebook` for an example.
