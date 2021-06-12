@@ -12,4 +12,6 @@
   - Share the link - [https://www.data-forge-notebook.com/](https://www.data-forge-notebook.com/)
 - Share the product video 
   - [https://www.youtube.com/watch?v=HO1J1G_A3d8](https://www.youtube.com/watch?v=HO1J1G_A3d8)
+- Send me a cool example notebook that I can use to promote DFN.
+- Make a video of how you using DFN that I can share on social media.
 - [**Buy** the pro version](https://www.data-forge-notebook.com/product)
