@@ -7,6 +7,9 @@ Dark mode
 - Pluggable data sources and outputs that can be developed by users
 - Browser-based notebooks (in addition to Node.js notebooks)
 - Online version of Data-Forge Notebook (able to run notebooks in the cloud, massive stretch goal).
+- Features for easier data editing, transformation, filtering, analysis and visualization.
+- Improvements to editing and running notebooks.
+- Debugging code and automatically visualising the content of variables.
 
 Like I said, just a taste, because I actually have a huge list of features that I'd love to implement (thanks to those who asked for features).
 
