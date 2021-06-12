@@ -1,5 +1,7 @@
 ## How can I help support Data-Forge Notebook?
 
+There are many ways you can help, choose the ones you like:
+
 - Sign up and download the free version! 
   - Seriously! [Get it here](https://www.data-forge-notebook.com/)
 - Follow the developer on Twitter - https://twitter.com/ashleydavis75  
