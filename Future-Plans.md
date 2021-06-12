@@ -1,7 +1,3 @@
-Welcome to 2021! 
-
-2020 was a difficult year for everyone, but 2021 will be better!
-
 I have big plans for the future Data-Forge Notebook... here's a taste:
 
 Dark mode
