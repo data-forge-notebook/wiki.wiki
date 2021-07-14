@@ -8,6 +8,14 @@ When are you coding in Data-Forge Notebook you are simply coding against Node.js
 
 Have feedback? [Please get in touch](about).
 
+## What are the core principles of DFN?
+
+- Notebook code runs on Node.js (in the future it will support browser-based JavaScript code as well)
+- All code that works in DFN should also work just on Node.js (this is becoming more difficult to maintain as DFN supports more sophisticated visualizations).
+- Supports TypeScript out of the box
+- Prototype JavaScript and TypeScript code then export it and use it in production.
+- Includes everything you need, just download it and start coding.
+
 ## What does DFN include?
 
 Data-Forge Notebook includes a portable embedded version of [Node.js](https://nodejs.org). This won't interfere with any existing Node.js you may already have installed on your system.
