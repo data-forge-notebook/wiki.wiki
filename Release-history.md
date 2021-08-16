@@ -4,6 +4,18 @@ KNOWN ISSUES:
 - The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.6
+- Fixed positioning of toast notifications.
+- Provided a new way to dismiss the into notebook notification when you've already seen it and don't want to see it again.
+- Fixed an issue with text output that would blow up the renderer if non-text data was placed in the output.
+- Added command line argument --geometry=<width>x<height>+<x>+<y>. This allows you to set the size and position of the initial DFN window.
+- Updated embedded Node.js to version 14.17.4.
+- Build a multi-platform CD pipeline for automated testing and nightly builds. I have a continous integration/deployment pipeline online finally!
+- Got the suite of smoke tests working again for the first time in a long time. These are automated tests that run against the entire DFN application (which runs in headless mode).
+- Enabled "sandbox" mode for the iframe used by `display.html`. This allows HTML in the iframe to run scripts, but it doesn't have permission to do anything else.
+- Disabled clicking in the iframe used by `display.html`. Clicking a link in the iframe generates an uncatchable error that I can't report to the user. So I've disabled clicking for now.
+- Removed the warning you get trying to run a notebook while the evaluation engine is still warming up. Not instead it simply waits until the evaluation engine is ready and then it runs the notebook you requested to run. This saves you having to dismiss the popup notification and attempt to run the notebook again in a bit of time.
+
 v1.10.5
 - Fixed the close button in the keyboard shortcuts overlay.
 - Fixed the hotkey for the hotkeys overlay from within monaco editor (you can type a forward slash in the editor again now without it opening the hotkeys overlay).
