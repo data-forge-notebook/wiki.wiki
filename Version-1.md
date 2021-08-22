@@ -30,3 +30,5 @@ This document lists the features present in version 1.
 |Text search within a notebook|
 |Cell editing operations: split, merge, duplicate.|
 |Multiple notebooks can be open at once.|
+
+[Please checkout features comming in the future!](Road-Map)

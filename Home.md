@@ -5,6 +5,7 @@ Please feel free to add new pages or improve existing pages!
 * [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
 * [Give your support for Data-Forge Notebook!](give-support)
 * [Future Plans](Future-Plans)
+* [Version 1 features](Version-1)
 * [Roadmap](Road-map)
 * [Overview](overview)
 * [Installation instructions](installation-instructions)
