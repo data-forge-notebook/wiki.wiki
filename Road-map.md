@@ -65,3 +65,5 @@ This list is the wishlist. These are the stretch goals I'd love to add someday.
 |Add comments notes, comments and annotations to a notebook|
 
 [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
+
+[You can support Data-Forge Notebook!](give-support)

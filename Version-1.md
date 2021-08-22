@@ -32,3 +32,5 @@ This document lists the features present in version 1.
 |Multiple notebooks can be open at once.|
 
 [Please checkout features comming in the future!](Road-Map)
+
+[You can support Data-Forge Notebook!](give-support)
