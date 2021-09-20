@@ -1,8 +1,17 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
 KNOWN ISSUES:
-- The JSON / JS-data visualizer is very bad for performance on large data sets and can hang the notebook editor.
 - Visualising large data sets can make the notebook editor run out of memory and crash.
+
+v1.10.7
+- Marked "fs/promises" as a built in module that doesn't need to be installed from npm.
+- New links added to the Help menu:
+  - Data-Forge Notebook videos on YouTube
+  - Devdocs (a great source of documentation related to JavaScript/TypeScript)
+- Revised the auto scrolling so that it is more accurate and hopefully less jump while editing notebooks with large cells.
+- Fixed a scrolling issue that was cause by the old code that resized the code editor for each cell to fit the content. I fixed this by introducing a hidden Monaco editor whose only purpose is compute the designed height of the normal visible code editor.
+- Fixed obscured Monaco Editor menus! Previously menus like the one for code completion have been obscured at the edge of cells. Now they are not obscured and you can see the full menu!
+- Replaced react-json-view (https://www.npmjs.com/package/react-json-view) with react-json-tree (https://www.npmjs.com/package/react-json-tree) which seems to have much better performance. I've tested with this with a JSON file that has 34,0000 lines (1,765 kb). DFN can now visualize very large JSON files!
 
 v1.10.6
 - Fixed positioning of toast notifications.
