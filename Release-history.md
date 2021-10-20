@@ -3,6 +3,14 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
 KNOWN ISSUES:
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.8
+- Added various new links to the help menu.
+- Fixed an issue where the selected version of Node.js wasn't being saved to the notebook data format.
+- Removed opt-in performance tracking code because I haven't used it for sometime.
+- Extracted the evaluation-engine and data-model to separate code libraries to be shared with the prototype of "DFN online".
+- Now disposing of the "hidden" Monaco editor model. Issue introduced last release, the hidden model was added to be able to compute the size of the real editor but it wasn't being cleaned up. This was resulting in an error on notebook reload that was hanging the editor.
+- Fixed cosmetic issues where adding and clearing outputs/errors wasn't resizing the cell handle.
+
 v1.10.7
 - Marked "fs/promises" as a built in module that doesn't need to be installed from npm.
 - New links added to the Help menu:
