@@ -16,7 +16,7 @@ Please feel free to add new pages or improve existing pages!
 * [Visualizing data](visualizing-data)
 * [Asynchronous coding](asynchronous-coding)
 * [Command line parameters](command-line-parameters)
-* [Supporters](wiki/supporters)
+* [Supporters](supporters)
 
 [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
 
