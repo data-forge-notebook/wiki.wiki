@@ -1,4 +1,4 @@
-I have big plans for the future Data-Forge Notebook... please check out the [roadmap](Road-map).
+I have big plans for the future of Data-Forge Notebook... please check out the [roadmap](Road-map).
 
 The exciting news right now is that a prototype of [Data-Forge Notebook Online](https://online.data-forge-notebook.com/) is published!
 
