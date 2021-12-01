@@ -3,6 +3,15 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
 KNOWN ISSUES:
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.10.9
+- `display.table` now works automatically for Data-Forge `DataFrame` and `Series`.
+- When an array of rows is passed to `display.table` the first row is now used as the header.
+- Fixed a cosmetic issue resizing the cell handle when stale output/errors are removed after code evaluation.
+- Fixed a cosmetic issue resizing the cell handle when changing between edit and preview modes in a markdown cell.
+- Data-Forge series and dataframe can now be passed directly to `display.plot`.
+- Added new example notebook `frequency-table.notebook` that shows how to create and plot a frequency table with Data-Forge and Data-Forge Notebook.
+- Fixed broken "error boundary" around the cell output to capture and display errors in the output and visualisers code when it occurs.
+
 v1.10.8
 - Added various new links to the help menu.
 - Fixed an issue where the selected version of Node.js wasn't being saved to the notebook data format.
