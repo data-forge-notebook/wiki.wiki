@@ -9,7 +9,7 @@ Need to give feedback?
 Please reach out.
 
 - Email: ashley@codecapers.com.au
-- Twitter: ashleydavis75
+- Twitter: @codecapers
 
 Please **tell** your friends and colleagues about Data-Forge Notebook!
 
