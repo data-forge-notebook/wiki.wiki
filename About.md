@@ -2,6 +2,8 @@
 
 It is a notebook-style app for data analysis, transformation and visualization in JavaScript for Windows, MacOS and Linux.
 
+Checkout [the roadmap](Roadmap) to see what's coming!
+
 Want to get in touch? 
 
 Need to give feedback?
