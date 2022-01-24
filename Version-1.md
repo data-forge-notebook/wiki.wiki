@@ -4,7 +4,7 @@ Data-Forge Notebook version 1 is cross platform application (Windows, MacOS and 
 
 This document lists the features present in version 1.
 
-Data-Forge Notebook v2 will be open source, read about new features in [the roadmap](Roadmap).
+Data-Forge Notebook v2 will be open source, read about new features in [the roadmap](Road-map).
 
 [Follow the developer on Twitter for more frequent news and updates](https://twitter.com/codecapers)
 
