@@ -1,4 +1,4 @@
-[Data-Forge Notebook](http://www.data-forge-notebook.com/) is developed by [Ashley Davis](http://www.codecapers.com.au/).
+[Data-Forge Notebook](http://www.data-forge-notebook.com/) is developed by [Ashley Davis](http://www.codecapers.com.au/about).
 
 It is a notebook-style app for data analysis, transformation and visualization in JavaScript for Windows, MacOS and Linux.
 
