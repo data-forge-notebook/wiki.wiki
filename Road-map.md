@@ -12,16 +12,16 @@ You can follow design and development of the code in [the editor-core repository
 
 - DFN v2 will be open source! That means you can contribute to its design and development!
 - It will be open to customization in various way:
- - Pluggable cell and output types
- - Revised styling - aiming for users to more easily contribute their own themes
- - Cleanly separate and document the "evaluation engine" (this could allow users to plug new languages into DFN)
+  - Pluggable cell and output types
+  - Revised styling - aiming for users to more easily contribute their own themes
+  - Cleanly separate and document the "evaluation engine" (this could allow users to plug new languages into DFN)
 - A new mergable notebook format (JSON notebooks have made collaboration difficult)
 - Browser-based notebooks/cells
 - DFN Online (stretch goals)
- - Edit and run your notebooks online
- - Publish your notebooks to share them with the world
- - Search the online notebook gallery for examples
- - Embed notebooks in other web pages
+  - Edit and run your notebooks online
+  - Publish your notebooks to share them with the world
+  - Search the online notebook gallery for examples
+  - Embed notebooks in other web pages
 
 There's so much more on my wishlist for DFN, but 2022 will be about opening it up to the community and seeing where we can take it from there!
 
