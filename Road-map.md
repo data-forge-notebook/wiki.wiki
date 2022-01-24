@@ -19,6 +19,7 @@ You can follow design and development of the code in [the editor-core repository
   - Cleanly separate and document the "evaluation engine" (this could allow users to plug new languages into DFN)
 - A new mergable notebook format (JSON notebooks have made collaboration difficult)
 - Browser-based notebooks/cells
+- Context sensitive help
 - DFN Online (stretch goals)
   - Edit and run your notebooks online
   - Publish your notebooks to share them with the world
