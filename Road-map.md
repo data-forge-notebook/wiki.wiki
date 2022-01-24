@@ -12,7 +12,7 @@ You can follow design and development of the code in [the editor-core repository
 
 # What's coming for DFN v2
 
-- DFN v2 will be open source! That means you can contribute to its design and development!
+- [DFN v2 will be open source!](https://github.com/data-forge-notebook/editor-core) That means you can contribute to its design and development!
 - It will be open to customization in various way:
   - Pluggable cell and output types
   - Revised styling - aiming for users to more easily contribute their own themes
