@@ -4,7 +4,7 @@ This is the road map of features that are planned for [Data-Forge Notebook](http
 
 # Where does Data-Forge Notebook go next? 
 
-Data-Forge Notebook is being open sourced in 2022!
+Data-Forge Notebook is being **open sourced** in 2022!
 
 You can follow design and development of the code in [the editor-core repository](https://github.com/data-forge-notebook/editor-core) that I've set aside as a placeholder for the main DFN code.
 
