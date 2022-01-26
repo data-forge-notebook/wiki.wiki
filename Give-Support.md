@@ -2,6 +2,10 @@
 
 There are many ways you can help, choose the ones you like:
 
+- Support the open source releass:
+  - **Star** [the main code repository](https://github.com/data-forge-notebook/editor-core).
+  - Contribute to [the wiki](https://github.com/data-forge-notebook/wiki/wiki).
+  - Contribute to discussions and code on [the main code repository](https://github.com/data-forge-notebook/editor-core).
 - Sign up and download the free version! 
   - Seriously! [Get it here](https://www.data-forge-notebook.com/)
 - Follow the developer on Twitter - https://twitter.com/codecapers  
