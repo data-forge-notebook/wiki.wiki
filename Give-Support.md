@@ -2,7 +2,7 @@
 
 There are many ways you can help, choose the ones you like:
 
-- Support the open source releass:
+- Support the open source release:
   - **Star** [the main code repository](https://github.com/data-forge-notebook/editor-core).
   - Contribute to [the wiki](https://github.com/data-forge-notebook/wiki/wiki).
   - Contribute to discussions and code on [the main code repository](https://github.com/data-forge-notebook/editor-core).
