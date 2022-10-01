@@ -16,6 +16,6 @@ You can follow design and development of the code in [the editor-core repository
 
 # DFN Online!
 
-Check out the prototype of [Data-Forge Notebook Online](https://online.data-forge-notebook.com/)! DFN Online means you'll easily be able to publish and share your notebooks with the world. I'm hoping to take this further in 2022.
+Check out the prototype of Data-Forge Notebook Online! (the DFN Online prototype has been taken down to save money, I hope to resurrect the project in the future). DFN Online means you'll easily be able to publish and share your notebooks with the world. I'm hoping to take this further in 2022.
 
 
