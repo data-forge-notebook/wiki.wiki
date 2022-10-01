@@ -8,7 +8,7 @@ Data-Forge Notebook is moving forward... please check out the [roadmap](Road-map
 
 Data-Forge Notebook is going open source!
 
-After much thought, I've decided to contribute DFN to the creative commons. I want DFN to have life beyond what I can achieve with it and I think it can benefit greatly from code contributions from the community. It's going to take some time to get the code fully out there, but through the process I also hope to make a few of the changes that I really want to see in DFN v2 (see [the updated roadmap](Road-map). The changes I want to make will really open up DFN and make it customisable by the community.
+After much thought, I've decided to contribute DFN to the creative commons. I want DFN to have life beyond what I can achieve with it and I think it can benefit greatly from code contributions from the community. It's going to take some time to get the code fully out there, but through the process I also hope to make a few of the changes that I really want to see in DFN v2 (see [the updated roadmap](Road-map)). The changes I want to make will really open up DFN and make it customisable by the community.
 
 The open sourcing of DFN and intended changes won't impact DFN v1. I'll continue to sell the desktop builds of DFN v1 so that people can continue to support this project financially. When DFN v2 is ready, I'll also start selling it as well, for people who want to support the project or even if you just want to avoid the hassle of building DFN from source code. At some point in the future I hope to start selling subscriptions to DFN Online, but I'm not yet sure if that's going to be viable.
 
