@@ -3,6 +3,12 @@ The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com
 KNOWN ISSUES:
 - Visualising large data sets can make the notebook editor run out of memory and crash.
 
+v1.11.0
+- Disabled all calls to the DFN server for licencing, news, analytics and updates. 
+- A licence key is no longer required to use DFN v1.11.0+.
+- Change the licencing agreement. Users can now use DFN however they like on as many computers as they like.
+- Updated the embedded Node.js to version 18.12.1.
+
 v1.10.9
 - `display.table` now works automatically for Data-Forge `DataFrame` and `Series`.
 - When an array of rows is passed to `display.table` the first row is now used as the header.
