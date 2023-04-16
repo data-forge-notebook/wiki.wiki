@@ -7,7 +7,7 @@ There are many ways you can help, choose the ones you like:
   - **Star** [the main code repository](https://github.com/data-forge-notebook/editor-core).
   - Contribute to [the wiki](https://github.com/data-forge-notebook/wiki/wiki).
   - Contribute to discussions and code on [the main code repository](https://github.com/data-forge-notebook/editor-core).
-- Sign up and download the free version! 
+- Sign up and download DFN V1 Pro for free! 
   - Seriously! [Get it here](https://www.data-forge-notebook.com/)
 - Follow the developer on Twitter - https://twitter.com/codecapers  
   - Then like and retweet the tweets about DFN.
