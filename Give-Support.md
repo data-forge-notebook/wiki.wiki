@@ -21,4 +21,3 @@ There are many ways you can help, choose the ones you like:
   - [https://www.youtube.com/watch?v=HO1J1G_A3d8](https://www.youtube.com/watch?v=HO1J1G_A3d8)
 - Send me a cool example notebook that I can use to promote DFN (email to ashley@codecapers.com.au).
 - Make a video of how you using DFN that I can share on social media.
-- [**Buy** the pro version](https://www.data-forge-notebook.com/product)
