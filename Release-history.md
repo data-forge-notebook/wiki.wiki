@@ -1,5 +1,187 @@
 The release history for [Data-Forge Notebook](http://www.data-forge-notebook.com)
 
+KNOWN ISSUES:
+- Visualising large data sets can make the notebook editor run out of memory and crash.
+
+v1.11.0
+- Disabled all calls to the DFN server for licencing, news, analytics and updates. 
+- A licence key is no longer required to use DFN v1.11.0+.
+- Change the licencing agreement. Users can now use DFN however they like on as many computers as they like.
+- Updated the embedded Node.js to version 18.12.1.
+
+v1.10.9
+- `display.table` now works automatically for Data-Forge `DataFrame` and `Series`.
+- When an array of rows is passed to `display.table` the first row is now used as the header.
+- Fixed a cosmetic issue resizing the cell handle when stale output/errors are removed after code evaluation.
+- Fixed a cosmetic issue resizing the cell handle when changing between edit and preview modes in a markdown cell.
+- Data-Forge series and dataframe can now be passed directly to `display.plot`.
+- Added new example notebook `frequency-table.notebook` that shows how to create and plot a frequency table with Data-Forge and Data-Forge Notebook.
+- Fixed broken "error boundary" around the cell output to capture and display errors in the output and visualisers code when it occurs.
+
+v1.10.8
+- Added various new links to the help menu.
+- Fixed an issue where the selected version of Node.js wasn't being saved to the notebook data format.
+- Removed opt-in performance tracking code because I haven't used it for sometime.
+- Extracted the evaluation-engine and data-model to separate code libraries to be shared with the prototype of "DFN online".
+- Now disposing of the "hidden" Monaco editor model. Issue introduced last release, the hidden model was added to be able to compute the size of the real editor but it wasn't being cleaned up. This was resulting in an error on notebook reload that was hanging the editor.
+- Fixed cosmetic issues where adding and clearing outputs/errors wasn't resizing the cell handle.
+
+v1.10.7
+- Marked "fs/promises" as a built in module that doesn't need to be installed from npm.
+- New links added to the Help menu:
+  - Data-Forge Notebook videos on YouTube
+  - Devdocs (a great source of documentation related to JavaScript/TypeScript)
+- Revised the auto scrolling so that it is more accurate and hopefully less jump while editing notebooks with large cells.
+- Fixed a scrolling issue that was cause by the old code that resized the code editor for each cell to fit the content. I fixed this by introducing a hidden Monaco editor whose only purpose is compute the designed height of the normal visible code editor.
+- Fixed obscured Monaco Editor menus! Previously menus like the one for code completion have been obscured at the edge of cells. Now they are not obscured and you can see the full menu!
+- Replaced react-json-view (https://www.npmjs.com/package/react-json-view) with react-json-tree (https://www.npmjs.com/package/react-json-tree) which seems to have much better performance. I've tested with this with a JSON file that has 34,0000 lines (1,765 kb). DFN can now visualize very large JSON files!
+
+v1.10.6
+- Fixed positioning of toast notifications.
+- Provided a new way to dismiss the into notebook notification when you've already seen it and don't want to see it again.
+- Fixed an issue with text output that would blow up the renderer if non-text data was placed in the output.
+- Added command line argument --geometry=<width>x<height>+<x>+<y>. This allows you to set the size and position of the initial DFN window.
+- Updated embedded Node.js to version 14.17.4.
+- Build a multi-platform CD pipeline for automated testing and nightly builds. I have a continous integration/deployment pipeline online finally!
+- Got the suite of smoke tests working again for the first time in a long time. These are automated tests that run against the entire DFN application (which runs in headless mode).
+- Enabled "sandbox" mode for the iframe used by `display.html`. This allows HTML in the iframe to run scripts, but it doesn't have permission to do anything else.
+- Disabled clicking in the iframe used by `display.html`. Clicking a link in the iframe generates an uncatchable error that I can't report to the user. So I've disabled clicking for now.
+- Removed the warning you get trying to run a notebook while the evaluation engine is still warming up. Not instead it simply waits until the evaluation engine is ready and then it runs the notebook you requested to run. This saves you having to dismiss the popup notification and attempt to run the notebook again in a bit of time.
+
+v1.10.5
+- Fixed the close button in the keyboard shortcuts overlay.
+- Fixed the hotkey for the hotkeys overlay from within monaco editor (you can type a forward slash in the editor again now without it opening the hotkeys overlay).
+
+v1.10.4
+- Console output and strings passed to `display` are now automatically rendered as preformatted text (like the function `display.text`). It seems natural that DFN should work this way and I've made the change over since a user highlighted it.
+- Mixed type charts are now supported. You can configure chart type per data series, see `charts.notebook` for an example.
+- Added a recent file picker, it is invoked using Cmd/Ctrl+P and the command palette is now invoked using Cmd/Ctrl+Shift+P.
+- Added an example browser that is invoked with Cmd/Ctrl+E.
+- Updated Data-Forge Plot to the new version that is just a wrapper for the Plot library. This allowed me to clean up some deprecated and now redundant code in DFN.
+
+v1.10.3
+- Fixed an issue in the evaluation engine with a missing file that was causing some errors in notebooks not to be reported. I believe this issue was introduced in 1.10.0 after a big file system restructure.
+- Can now add annotations to charts via the `display.plot` function. Check out charts.notebook for an example.
+- Updated example notebooks charts.notebook and alpha-vantage-example.notebook to show examples of rendering candlestick charts.
+- Updated to ApexCharts version 3.23.1
+- Added stubs for all display functions to exported Node.js code.
+- `display.table` now maps to `console.table` in exported Node.js code.
+- Add link in the Help menu to docs for the Plot library.
+- Replaced spaces in names of exported directories (e.g. "export node.js project") with hypens to work around an issue when opening the folder in Visual Studio Code on Linux.
+- Replaced the `request` library with `axios` in multiple example notebooks.
+- You can now add your version of Node.js to Data-Forge Notebook by copying it into a subdirectory of `<user-directory>/Data-Forge Notebok/nodejs`. For example you might wan to build your own Node.js from source code and put it under `<user-directory>/Data-Forge Notebok/nodejs/Latest`, now you can select as the runtime to use for your notebooks.
+- Using Axios was causing a notebok to hang due to undestroyed async resources (specifically TLSWRAP). I'm not sure how or why this particular resources isn't being cleaned up. It's got something to do with sockets. At first I though it might be the socket being cached for reuse, but that appears not to be the case. It could be a genuine memory leak in Axios or Node.js that's keeping this resourse alive. For now I'm simply ignoring this resource type int he async tracker, not ideal but I've spent many hours debugging (built Node.js from source code even) and haven't nailed the problem or hit on a better workaround.
+- Added a hotkey overlay that is toggle by Ctrl+Shift+/.
+
+v1.10.2
+- Corrected an issue in the auto update system. The published manifest (that determines the new version to download) is now separate per operating system which means I can now update separately depending on the OS (Mac, Linux and Windows). This would have been useful for the previous release which was a patch fix for Linux only.
+- Added a button to reset to the default zoom.
+- Now saving the current zoom level in settings.
+- Reverted the change from 1.10.0 that strips errors and outputs when a syntax error occurs, this actually causes all errors and output to be stripped when only running a single cell, which wasn't the intention.
+- Performance improvement for code evaluation: No longer tracking callstacks for async operations (useful for debugging, but not relevant in production).
+- Fixed error "maximum callstack exceeded" in the evaluation engine. This error was triggered by having deep nested asynchronous code (which is easier than you might think). It was caused by a function in DFN's async operation tracker that was recursing through the tree of async operations to find the ID of the code cell that is ultimately responsible for the async operation. I've added more caching to this code so that it will be rare to go more than one level deep in this recursive function call.
+- Fixed z-index of tooltips so they are above the toolbar.
+- Added a success notification toast when a new version of Node.js has been successfully downloaded and unpacked.
+
+v1.10.1 (Linux only patch)
+- Now unpacking the eval engine to the app's data path to avoid issue on Linux unpacking to readonly file system.
+
+v1.10.0
+- Cells are now lazily rendered when the first time they become visible in the viewport.
+- Fixed an issue with the `display.geo` function that was causing notebook editor to be set to a blank screen when marker containing coordinates `[null, null]` or `[undefined, undefined]` was passed in. This is still a bad input, but DFN handles it properly now. I've added an "error boundary" around each cell output now so that it the output throws an error it will be handled without taking down the notebook editor.
+- Replaced the insert cell icons next to each cell with the same icons used in the toolbar/menu, after feedback that it was confusing having two sets of icons.
+- Updated to latest Monaco Editor from Visual Studio Code.
+- Changed the styling of web exports for notebooks to better match the styling in the notebook editor.
+- Fixed blank image when capturing a notebook or output to a PNG on MacOS.
+- Restructured the way loading TypeScript typedef files works for better performance and to make sure it works for all libraries that have "types" or "typings" in the package file.
+- Implemented notebook settings with:
+  - Runtime manager: Use it to download and use different versions of Node.js
+  - Package manager: Use to manage the packages installed for a notebook.
+- Fixed the position of the toolbar so it's properly aligned above the notebook editor.
+- Big restructure in the code to better organized the various parts of the application (e.g. main process, notebook editor, global worker process, notebook worker processes and evaluation engine processes, yes DFN is an application composed of many processes).
+- New example notebook
+  - pattern-matching-with-z.notebook: Shows how to use the z library to do pattern matching in JavaScript.
+- Fixes to element focus and scrolling to make it more reliable.
+- Added toolbar buttons for navigating backward and forward through cells in the notebook.
+- Can now split, merge and duplicate cells.
+- Fixed issues with cell run buttons not changing to "stop" buttons while the sheet is being evaluated.
+- Fixed syntax errors so they are attached to the code cell where the error occurred (instead of just attaching the error to the first cell).
+- Stale errors and outputs are actually removed from the notebook when there's a syntax error.
+- Now preventing being able to open, create, save (etc) a notebook while in the middle of working to open or create a notebook.
+- The code for the evaluation engine is now unpacked from the application package (the ASAR file) on startup so that it can be updated by the automatic updater (which downloads a new ASAR package).
+
+v1.9.8
+- Updated to latest Node.js LTS v12.18.3.
+  - This update is to make sure that Tensorflow.js can be used with DFN.
+- Added new Grademark example notebooks to demonstrate short selling and new optimization algorithms.
+- Updated existing Gradmark examples to the latest version of Grademark.
+- Add new example notebooks showing how to use the Twitter HTTP API.
+- Disabled animations for display.plot charts. This was causing performance problems in notebooks with many charts are a large amount of data rendered in a chart.
+- Throttled rendering of output. Otherwise a large amount of console logging overwhelms the notebook editor.
+- Now throttling outputs in the evaluation engine so they are buffered up before being sent to the editor for display in the notebook. Before this change large amounts of console logging could overwhelm the editor and cause it to hang.
+- Moved cell up, down and delete buttons to the top right of each cell to make them easier to find.
+- Separated the cell delete button so it's not clicked by accident, highlighted it red to indicate danger.
+- Fixed rendering anomalies (making the delete button overlap with the cell) that were occurring when resizing the notebook editor window to a smaller width.
+- Increased the z-index of the find dialog so it's not obscured by the toolbar.
+- Find/replace dialog "find" input now has existing text selected whenever it is opened.
+- Fixed startup of evaluation engine when double-clicking a notebook in Explorer/Finder to start DFN and open the notebook.
+- Fixed the hotkey for "evaluate only this cell". It's bound properly to Ctrl/Cmd+Shift+R now.
+
+v1.9.7
+- Generally disabled CSS "smooth scrolling". 
+    - This removes the animated "scroll to top" when a new notebook is created or when a notebook is opened. It now jumps instantly to the top. 
+    - It might fix other scrolling issues related to Monaco Editor.
+    - The scrolling for "focus bottom cell" and "focus top cell" works correctly now.
+- Drag and drop cell rearrangement was broken for new notebooks created after the first notebook in a window was opened or created. This is fixed now so that drag and drop works for cell in every notebook.
+- Added a new menu item (under the file menu) and toolbar button to reload the current notebook.
+- The prompt for automatic update now has a link to release notes so you can see what's changed.
+- HTML that is rendered via `display.html` is now correctly encoded so that symbols and special characters (like #) are rendered correctly.
+- Added a new example notebook that shows how to use Cron to invoke scheduled jobs (cron-example.notebook).
+
+v1.9.6
+- Added a new example for performance testing a REST API over time.
++- Fixed an issue with utf8 characters not being displayed correctly through `display.html`.
+- Fixed a problem where selecting a code cell automatically scrolls to the start of the code cell. This was more of a problem in big code cells (cells that scroll off screen). I had to make a fix to Monaco Editor for this so I've integrated the latest version of the Monaco Editor code.
+
+v1.9.5
+- Removed automated scrolling as much a possible to stop it happening when it's not really needed (which is really annoying).
+- Added a new example that shows how to publish a tweet using JavaScript and the Twitter API.
+
+v1.9.4
+- Bug fix that effects TypeScript notebooks only. I had made an optimization earlier where the TypeScript dependency was removed from the notebook's package.json file. This broke TypeScript notebooks in the production build of Data-Forge Notebook (but not in the dev build, which is why it slipped through). I've reverted part of that optimisation to fix the problem. Now TypeScript is installed for each TypeScript notebook and the local dependency is loaded for compilation. Unfortunately this makes creating and evaluating TypeScript notebooks a bit slower but at least working functionality is restored. I may try and optimise this again in the future.
+
+v1.9.3
+- Improved progress reporting while the application is busy.
+- Revised shutdown logic to fix issues quitting.
+- Fixed a shutdown crash on MacOS when quitting from the Dock.
+- Performance improvements to show the editor window just a little bit quicker.
+- Throttled window resize events for better performance when resizing the editor window.
+- Switched over to the production version of React!! (for better performance).
+- Fixed the positions of various popup menus (including the "New notebook" popup menu in the toolbar) to be at the "bottom" so that the never appear in the wrong place only to be obscured.
+- Fixed an issue that was causing all windows to be closed on Windows and Linux when the close button is clicked for only one window. Now only that window is closed.
+
+v1.9.2
+- Officials release of Data-Forge Notebook Free - a free version of the application.
+
+v1.9.1
+- Test release of Data-Forge Notebook Free.
+
+v1.9.0
+- Beta release of Data-Forge Notebook Free.
+- New build scripts using Task-Mule for a consolidated cross-platform build and to make it easier to create new builds.
+- Implemented automatic update.
+- Updated Electron to version 8.2.5.
+- Separate intro and example notebooks so it takes less time to install dependencies for the intro notebooks.
+- Various other improvements for new user onboarding.
+- Fixed issues with capturing local variables for reuse in later evaluations.
+- Removed notebook dependencies on Babel and TypeScript because these are built into the application. This makes it quicker to start create/open a new notebook.
+- Removed tsconfig.json and .babelrc configuration files. This makes it faster to evaluate notebooks.
+- Removed cached new project templates, with the default dependencies and config file removed this is unnecessary machinery that can't possibly improve performance.
+- Improvements to intellisense so that declarations in other cells show up.
+- Added better error handling for windows that reports errors back to the main log (ensuring that errors are not lost).
+- Various fixes to make sure that the DFN can operate with no internet connection (internet is only created to activate the first time).
+- Startup performance improvements making it quicker to start the first editor window.
+
 > v1.8.1
 - Fixed the broken zoom out button in the toolbar.
 - Fixed an issue with the command palette that it wasn't being dismissed when the background was clicked.
