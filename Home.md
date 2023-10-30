@@ -1,4 +1,4 @@
-Welcome to the [Data-Forge Notebook](http://www.data-forge-notebook.com) Wiki
+Welcome to the Wiki for [Data-Forge Notebook V1](http://www.data-forge-notebook.com).
 
 [Data-Forge Notebook v2 will be open source](https://github.com/data-forge-notebook/editor-core), read about new features in [the roadmap](Road-map).
 
