@@ -12,7 +12,7 @@ After much thought, I've decided to contribute DFN to the creative commons. I wa
 
 The open sourcing of DFN and intended changes won't impact DFN v1. I'll continue to sell the desktop builds of DFN v1 so that people can continue to support this project financially. When DFN v2 is ready, I'll also start selling it as well, for people who want to support the project or even if you just want to avoid the hassle of building DFN from source code. At some point in the future I hope to start selling subscriptions to DFN Online, but I'm not yet sure if that's going to be viable.
 
-You can follow design and development of the code in [the editor-core repository](https://github.com/data-forge-notebook/editor-core) that I've set aside as a placeholder for the main DFN code.
+You can follow design and development of the code in [the DFN repository](https://github.com/data-forge-notebook/data-forge-notebook) that I've set aside as a placeholder for the main DFN code.
 
 # DFN Online!
 

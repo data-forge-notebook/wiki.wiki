@@ -6,10 +6,11 @@ Welcome to the Wiki for [Data-Forge Notebook V1](http://www.data-forge-notebook.
 
 Please feel free to add new pages or improve existing pages!
 
-* [Get Data-Forge Notebook](http://www.data-forge-notebook.com)
-* [Give your support for Data-Forge Notebook!](give-support)
+* [DFN landing page](http://www.data-forge-notebook.com)
+* [Get DFN](https://github.com/data-forge-notebook/data-forge-notebook/releases)
+* [Give your support for DFN](give-support)
 * [Future Plans](Future-Plans)
-* [Version 1 features](Version-1)
+* [Version 2 features](Version-2)
 * [Roadmap](Road-map)
 * [Overview](overview)
 * [Installation instructions](installation-instructions)
@@ -22,6 +23,4 @@ Please feel free to add new pages or improve existing pages!
 * [Command line parameters](command-line-parameters)
 * [Supporters](supporters)
 
-[Get Data-Forge Notebook](http://www.data-forge-notebook.com)
-
-[You can support Data-Forge Notebook!](give-support)
+[Support DFN](give-support)

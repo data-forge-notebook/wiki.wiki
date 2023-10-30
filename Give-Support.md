@@ -4,9 +4,9 @@ There are many ways you can help, choose the ones you like:
 
 - Send donations through PayPal to ashley@codecapers.com.au
 - Support the open source release:
-  - **Star** [the main code repository](https://github.com/data-forge-notebook/editor-core).
+  - **Star** [the main code repository](https://github.com/data-forge-notebook/data-forge-notebook).
   - Contribute to [the wiki](https://github.com/data-forge-notebook/wiki/wiki).
-  - Contribute to discussions and code on [the main code repository](https://github.com/data-forge-notebook/editor-core).
+  - Contribute to discussions and code on [the main code repository](https://github.com/data-forge-notebook/data-forge-notebook).
 - Sign up and download DFN V1 Pro for free! 
   - Seriously! [Get it here](https://www.data-forge-notebook.com/)
 - Follow the developer on Twitter - https://twitter.com/codecapers  
