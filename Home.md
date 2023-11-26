@@ -12,7 +12,7 @@ Please feel free to add new pages or improve existing pages!
 * [Get DFN](https://github.com/data-forge-notebook/data-forge-notebook/releases)
 * [Give your support for DFN](give-support)
 * [Future Plans](Future-Plans)
-* [Version 2 features](Version-2)
+* [Version 1 features](Version-1)
 * [Roadmap](Road-map)
 * [Overview](overview)
 * [Installation instructions](installation-instructions)
