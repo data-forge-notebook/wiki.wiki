@@ -1,5 +1,7 @@
 Welcome to the Wiki for [Data-Forge Notebook V1](http://www.data-forge-notebook.com).
 
+[Follow this link for the V2 wiki](https://github.com/data-forge-notebook/data-forge-notebook/wiki)
+
 [Data-Forge Notebook v2 will be open source](https://github.com/data-forge-notebook/data-forge-notebook), read about new features in [the roadmap](Road-map).
 
 [Follow the developer on Twitter for more frequent news and updates](https://twitter.com/codecapers)
